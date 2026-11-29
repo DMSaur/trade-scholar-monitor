@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28 09:33",
+ "generated_at": "2026-11-29 09:34",
  "window_days": 365,
  "items": [
   {
@@ -286,6 +286,29 @@
      }
     ],
     "scholar_name": "Chad Bown"
+   }
+  },
+  {
+   "uid": "oa:W7240267704",
+   "source": "scholar",
+   "title": "Trade and Industrial Policy in Supply Chains: Directed Technological Change in Rare Earths",
+   "authors": "Laura Alfaro, Harald Fadinger, Jan Schymik, Gede Virananda",
+   "venue": "CESifo",
+   "url": "https://doi.org/10.65864/x71jzj98jj",
+   "date": "2026-11-24",
+   "abstract": "Endogenous technological change can reverse the cost increases that downstream industries face when supplies of critical inputs are restricted. We build a multi-country, multi-sector model with input-output linkages, where directed innovation causes this reversal in input-intensive industries where inputs are complementary. Innovation-driven changes in relative prices across industries induce expenditure switching. Feedback from innovation-scale effects can even increase exports of input-intensive industries. Consistent with the model, we find that industries more exposed to China’s 2010 rare-earth export restrictions increased rare-earth-related innovation and exports relative to less exposed industries. In the calibrated model, technological adjustment offsets welfare losses from the restrictions.",
+   "summary_zh": "构建多国多部门模型，发现稀土出口限制促使相关创新与出口增加，技术调整抵消福利损失。",
+   "title_zh": "供应链中的贸易与产业政策：稀土领域的有向技术变迁",
+   "abstract_zh": "内生技术变迁能够逆转下游产业在关键投入品供应受限时面临的成本上升。我们构建了一个具有投入产出联系的多国多部门模型，其中定向创新在投入品互补的投入密集型产业中导致这种逆转。创新驱动的跨产业相对价格变化引发支出转换。创新规模效应的反馈甚至可以增加投入密集型产业的出口。与模型一致，我们发现，相对于暴露程度较低的产业，更多暴露于中国2010年稀土出口限制的产业增加了与稀土相关的创新和出口。在校准模型中，技术调整抵消了这些限制带来的福利损失。",
+   "tags": [
+    "供应链",
+    "出口管制",
+    "产业政策"
+   ],
+   "extra": {
+    "scholar_name": "Harald Fadinger",
+    "work_type": "report",
+    "doi": "10.65864/x71jzj98jj"
    }
   },
   {
@@ -6729,7 +6752,7 @@
  "themes": [
   {
    "tag": "贸易政策",
-   "n": 8
+   "n": 7
   },
   {
    "tag": "供应链",
@@ -6744,12 +6767,16 @@
    "n": 3
   },
   {
+   "tag": "出口管制",
+   "n": 3
+  },
+  {
    "tag": "方法论",
    "n": 3
   },
   {
-   "tag": "关税",
-   "n": 3
+   "tag": "产业政策",
+   "n": 2
   },
   {
    "tag": "贸易协定",
@@ -6760,19 +6787,15 @@
    "n": 2
   },
   {
+   "tag": "关税",
+   "n": 2
+  },
+  {
    "tag": "劳动力市场",
    "n": 2
   },
   {
-   "tag": "出口管制",
-   "n": 2
-  },
-  {
    "tag": "其他",
-   "n": 1
-  },
-  {
-   "tag": "产业政策",
    "n": 1
   }
  ],
@@ -7919,7 +7942,7 @@
    "homepage": "https://ucrisportal.univie.ac.at/en/persons/harald-fadinger/",
    "openalex": "A5062513709",
    "s2": "113699500",
-   "items": 3
+   "items": 4
   },
   {
    "name": "Beata Javorcik",
@@ -10358,7 +10381,7 @@
     },
     {
      "title": "Trade and Industrial Policy in Supply Chains: Directed Technological Change in Rare Earths",
-     "title_zh": "",
+     "title_zh": "供应链中的贸易与产业政策：稀土领域的有向技术变迁",
      "authors": [
       {
        "name": "Laura Alfaro",
@@ -10380,19 +10403,19 @@
      "discussants": [],
      "schedule": "2026-04-10 4:30 pm",
      "tags": [
+      "供应链",
       "出口管制",
-      "产业政策",
-      "供应链"
+      "产业政策"
      ],
-     "abstract": "Trade and industrial policies restricting critical inputs can inadvertently promote foreign downstream industries via a directed technological response. We provide evidence for this mechanism by examining rare earth elements (REEs) – critical manufacturing inputs with highly concentrated production and low substitutability. We show that China’s REE export restrictions in 2010 induced a surge in global innovation increasing REE input-efficiency and exports in REE-intensive industries. A quantitative trade model with Heckscher-Ohlin-based comparative advantage, directed technological change and input-output linkages rationalizes how input-supply restrictions induce REE-enhancing innovation and expand REE-intensive industries abroad. This directed technological response substantially mitigates foreign welfare losses.",
-     "abstract_zh": "限制关键投入品的贸易与产业政策可能通过定向技术反应无意中促进国外下游产业。我们通过考察稀土元素（REEs）——生产高度集中且可替代性低的关键制造业投入品——为这一机制提供证据。我们表明，中国2010年的稀土出口限制引发了全球创新激增，提高了稀土密集型产业的稀土投入效率和出口。一个具有基于赫克歇尔—俄林比较优势、定向技术变迁和投入产出关联的定量贸易模型，合理化了投入供给限制如何引致稀土增强型创新并在国外扩张稀土密集型产业。这种定向技术反应大幅缓解了外国福利损失。",
-     "intro_zh": "本文研究关键投入出口限制如何经由有向技术变迁影响外国下游产业。基于2010年中国稀土出口限制，发现其促进全球稀土效率创新和稀土密集型出口，并用含H-O比较优势、有向技术变迁与投入产出联系的量化模型解释，该响应显著缓解外国福利损失。",
-     "journal": "",
+     "abstract": "Endogenous technological change can reverse the cost increases that downstream industries face when supplies of critical inputs are restricted. We build a multi-country, multi-sector model with input-output linkages, where directed innovation causes this reversal in input-intensive industries where inputs are complementary. Innovation-driven changes in relative prices across industries induce expenditure switching. Feedback from innovation-scale effects can even increase exports of input-intensive industries. Consistent with the model, we find that industries more exposed to China’s 2010 rare-earth export restrictions increased rare-earth-related innovation and exports relative to less exposed industries. In the calibrated model, technological adjustment offsets welfare losses from the restrictions.",
+     "abstract_zh": "内生技术变迁能够逆转下游产业在关键投入品供应受限时面临的成本上升。我们构建了一个具有投入产出联系的多国多部门模型，其中定向创新在投入品互补的投入密集型产业中导致这种逆转。创新驱动的跨产业相对价格变化引发支出转换。创新规模效应的反馈甚至可以增加投入密集型产业的出口。与模型一致，我们发现，相对于暴露程度较低的产业，更多暴露于中国2010年稀土出口限制的产业增加了与稀土相关的创新和出口。在校准模型中，技术调整抵消了这些限制带来的福利损失。",
+     "intro_zh": "构建多国多部门模型，发现稀土出口限制促使相关创新与出口增加，技术调整抵消福利损失。",
+     "journal": "CESifo",
      "pdf_url": "https://conference.nber.org/conf_papers/f231196/f231196.pdf",
      "slides_url": "",
      "wp_num": "w33877",
-     "pub_url": "https://doi.org/10.3386/w33877",
-     "state": "oa"
+     "pub_url": "https://doi.org/10.65864/x71jzj98jj",
+     "state": "matched"
     },
     {
      "title": "Using Global Shocks to Understand the Level and Structure of Executive Compensation",
