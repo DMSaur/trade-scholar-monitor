@@ -1,7 +1,50 @@
 {
- "generated_at": "2026-11-29 09:34",
+ "generated_at": "2026-11-30 09:34",
  "window_days": 365,
  "items": [
+  {
+   "uid": "tweet:2127180252124262660",
+   "source": "tweet",
+   "title": "i handled the truth https://t.co/pelXlzgJ1T",
+   "authors": "@ChadBown",
+   "venue": "X (Twitter)",
+   "url": "https://x.com/ChadBown/status/2127180252124262660",
+   "date": "2026-11-29",
+   "abstract": "i handled the truth https://t.co/pelXlzgJ1T",
+   "summary_zh": "我处理了真相",
+   "title_zh": "",
+   "abstract_zh": "",
+   "tags": [
+    "其他"
+   ],
+   "extra": {
+    "handle": "ChadBown",
+    "name": "Chad P. Bown",
+    "is_retweet": false,
+    "is_reply": false,
+    "likes": 5,
+    "retweets": 1,
+    "views": 530,
+    "created_at": "2026-11-29T23:17:47+00:00",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYU9ZnOXYAANJHK.jpg"
+     }
+    ],
+    "links": [
+     {
+      "tco": "https://t.co/pelXlzgJ1T",
+      "skip": 1,
+      "url": "",
+      "title": "",
+      "domain": "",
+      "image": ""
+     }
+    ],
+    "scholar_name": "Chad Bown"
+   }
+  },
   {
    "uid": "tweet:2126055776833646722",
    "source": "tweet",
@@ -6756,11 +6799,11 @@
   },
   {
    "tag": "供应链",
-   "n": 7
+   "n": 6
   },
   {
    "tag": "全球价值链",
-   "n": 5
+   "n": 4
   },
   {
    "tag": "贸易弹性",
@@ -6768,10 +6811,6 @@
   },
   {
    "tag": "出口管制",
-   "n": 3
-  },
-  {
-   "tag": "方法论",
    "n": 3
   },
   {
@@ -6788,6 +6827,10 @@
   },
   {
    "tag": "关税",
+   "n": 2
+  },
+  {
+   "tag": "方法论",
    "n": 2
   },
   {
@@ -7117,7 +7160,7 @@
    "homepage": "",
    "openalex": "A5013651639",
    "s2": "46221253",
-   "items": 57
+   "items": 58
   },
   {
    "name": "Douglas Irwin",
