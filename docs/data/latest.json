@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 09:34",
+ "generated_at": "2026-12-02 09:34",
  "window_days": 365,
  "items": [
   {
@@ -6680,142 +6680,6 @@
     "work_type": "article",
     "doi": "10.11648/j.ajere.20251004.14"
    }
-  },
-  {
-   "uid": "oa:W7202116870",
-   "source": "scholar",
-   "title": "Productivism: New Industrial Policy and New Thinking in Global Economic Governance",
-   "authors": "Dani Rodrik",
-   "venue": "Research in Government and Economics",
-   "url": "https://doi.org/10.26599/rge.2025.9720105",
-   "date": "2025-12-01",
-   "abstract": "Abstract The global economy is grappling with deep structural strains. Decades of reliance on market liberalization and globalization have left many countries with fragile employment growth, industrial hollowing-out, and widening inequality. At the same time, intensifying disputes over industrial policy and technology have eroded trust in multilateral institutions and pushed the global trading system into gridlock. This paper advances productivism as a framework for rethinking economic governance. Productivism underscores the joint role of states and markets in building productive capacity and expanding employment opportunities. Unlike neoliberal approaches that cast the state as a corrective actor, productivism views governments as integral market participants—designing institutions, shaping incentives, and aligning economic outcomes with broader social objectives. The analysis suggests that productivist strategies can foster domestic upgrading and social welfare while also easing international tensions. By promoting transparency in policy justification and creating mechanisms for cross-border coordination, productivism offers both a viable policy paradigm for national development and a practical foundation for rebuilding global economic governance.",
-   "summary_zh": "针对全球经济结构性压力与贸易体系僵局，论文提出生产主义框架，强调国家与市场共同建设生产能力，可促进国内升级并缓和国际紧张。",
-   "title_zh": "生产主义：新产业政策与全球经济治理新思维",
-   "abstract_zh": "摘要 全球经济正艰难应对深层的结构性压力。数十年来对市场自由化和全球化的依赖，使许多国家面临脆弱的就业增长、产业空心化和不断扩大的不平等。与此同时，围绕产业政策和技术的争端不断加剧，削弱了对多边机构的信任，并使全球贸易体系陷入僵局。本文提出以生产主义作为重新思考经济治理的框架。生产主义强调国家和市场在建设生产能力和扩大就业机会中的共同作用。与新自由主义路径将国家视为矫正性行为主体不同，生产主义将政府视为不可或缺的市场参与者——设计制度、塑造激励，并使经济结果与更广泛的社会目标相一致。分析表明，生产主义战略能够促进国内升级和社会福利，同时也有助于缓解国际紧张。通过提高政策论证的透明度并建立跨境协调机制，生产主义既为国家发展提供了可行的政策范式，也为重建全球经济治理提供了务实基础。",
-   "tags": [
-    "产业政策",
-    "贸易政策"
-   ],
-   "extra": {
-    "scholar_name": "Dani Rodrik",
-    "work_type": "article",
-    "doi": "10.26599/rge.2025.9720105"
-   }
-  },
-  {
-   "uid": "oa:W7128979812",
-   "source": "scholar",
-   "title": "From MFN to “reciprocal tariffs”",
-   "authors": "Kevin O’Rourke",
-   "venue": "HAL (Le Centre pour la Communication Scientifique Directe)",
-   "url": "https://openalex.org/W7128979812",
-   "date": "2025-12-01",
-   "abstract": "International audience",
-   "summary_zh": "梳理最惠国待遇向对等关税转变的贸易政策史，分析关税制度演变及其影响。",
-   "title_zh": "从最惠国待遇到“对等关税”",
-   "abstract_zh": "国际受众",
-   "tags": [
-    "关税",
-    "贸易政策",
-    "贸易史"
-   ],
-   "extra": {
-    "scholar_name": "Kevin O'Rourke",
-    "work_type": "book-chapter",
-    "doi": ""
-   }
-  },
-  {
-   "uid": "oa:W7116887476",
-   "source": "scholar",
-   "title": "How Good is International Risk Sharing? Stepping Outside the Shadow of the Welfare Theorems",
-   "authors": "Mark Aguiar, Oleg Itskhoki, Dmitry Mukhin",
-   "venue": "National Bureau of Economic Research",
-   "url": "https://doi.org/10.3386/w34587",
-   "date": "2025-12-01",
-   "abstract": "We revisit whether global output is (Pareto) efficiently distributed across countries over time. The efficient allocation of goods across regions requires that the relative marginal utilities of consumption across countries comoves with the relative costs of the country-specific consumption bundles. Standard approaches to evaluating this property exploit the Welfare Theorems and equate the observed real exchange rate with the social relative costs of consumption. Given the large literature documenting the disconnect between exchange rates, relative prices faced by consumers in a given market, and relative quantities consumed, we develop a methodology that measures relative costs that is robust to this disconnect. We find that relative consumption growth across regions is significantly more correlated with our computed shadow prices than it is with observed real exchange rates, suggesting an allocation closer to efficient risk sharing. Moreover, we provide a decentralization that matches observed prices and quantities, enabling us to rationalize the better implied risk sharing with the failure of the standard correlations. The decentralization involves a combination of segmented foreign exchange markets and pricing-to-market behavior in goods markets. The model implies that consumption allocations are insulated from excess fluctuations in the exchange rate via the equilibrium pricing behavior of exporters. Institutional subscribers to the NBER working paper series, and residents of developing countries may download this paper without additional charge at www.nber.org.",
-   "summary_zh": "重估全球产出分配效率，构建对汇率脱节稳健的影子价格，发现风险分担更接近有效且可由市场分割与依市定价解释。",
-   "title_zh": "国际风险分担有多好？走出福利定理的阴影",
-   "abstract_zh": "我们重新考察全球产出是否随时间在各国之间实现（帕累托）有效分配。商品在各地区之间的有效配置要求，各国消费的相对边际效用与国别特定消费篮子的相对成本共同变动。评估这一性质的标准方法利用福利定理，并将观察到的实际汇率等同于消费的社会相对成本。鉴于大量文献记录了汇率、特定市场中消费者面临的相对价格与相对消费数量之间的脱节，我们开发了一种衡量相对成本的方法，该方法对这种脱节具有稳健性。我们发现，各地区的相对消费增长与我们计算出的影子价格的相关性显著高于其与观察到的实际汇率的相关性，这表明配置更接近有效的风险分担。此外，我们提供了一种与观察到的价格和数量相匹配的分散化方案，使我们能够用标准相关关系的失效来合理化更好的隐含风险分担。这种分散化涉及分割的外汇市场与商品市场中的按市场定价行为的结合。该模型意味着，通过出口商的均衡定价行为，消费配置免受汇率过度波动的影响。NBER工作论文系列的机构订阅者及发展中国家居民可在www.nber.org免费下载本文，无需额外费用。",
-   "tags": [
-    "汇率",
-    "方法论"
-   ],
-   "extra": {
-    "scholar_name": "Oleg Itskhoki",
-    "work_type": "report",
-    "doi": "10.3386/w34587"
-   }
-  },
-  {
-   "uid": "oa:W7112679110",
-   "source": "scholar",
-   "title": "Problemas com as tarifas de Trump",
-   "authors": "Paúl Krugman",
-   "venue": "DSpace (Federal University of Santa Catarina)",
-   "url": "https://openalex.org/W7112679110",
-   "date": "2025-12-01",
-   "abstract": "Em 2 de abril — o “Dia da Libertação” — Donald Trump impôs tarifas altíssimas a dezenas de países, incluindo nossos aliados mais próximos, bem como ilhas habitadas apenas por pinguins . De uma só vez, ele reverteu 90 anos de liberalização comercial dos EUA e violou acordos internacionais solenes. Trump não tentou aprovar suas tarifas no Congresso (que, por mais submissos que os republicanos sejam, não as teria aprovado).",
-   "summary_zh": "评述特朗普高关税政策，认为其逆转美国90年贸易自由化并违反国际协定。",
-   "title_zh": "特朗普关税的问题",
-   "abstract_zh": "4月2日——“解放日”——唐纳德·特朗普对数十个国家加征了极高关税，其中包括我们最亲密的盟友，以及仅有企鹅栖息的岛屿。他一下子逆转了美国90年的贸易自由化，并违反了庄严的国际协定。特朗普没有试图让国会批准其关税（无论共和党人多顺从，国会也不会批准这些关税）。",
-   "tags": [
-    "关税",
-    "贸易政策",
-    "贸易战"
-   ],
-   "extra": {
-    "scholar_name": "Paul Krugman",
-    "work_type": "other",
-    "doi": ""
-   }
-  },
-  {
-   "uid": "oa:W4417285764",
-   "source": "scholar",
-   "title": "Playing with Blocs",
-   "authors": "Barthélémy Bonadio, Zhen Huo, Elliot Kang, Andrei A. Levchenko, Nitya Pandalai-Nayar, Hiroshi Toma",
-   "venue": "IMF Working Paper",
-   "url": "https://doi.org/10.5089/9798229034029.001",
-   "date": "2025-12-01",
-   "abstract": "We adopt a data-driven approach to measure trade decoupling over 2015-2023. Countries are classified into three groups according to changes in their data-inferred trade costs with the US and China: those shifting toward the US bloc, those shifting toward the China bloc, and those with no change in alignment. We document that while cross-bloc trade costs rose, they were accompanied by falling within-bloc trade costs, with average trade costs falling marginally in line with global trade resilience. We use a quantitative model to compute the real income effects of this reconfiguration of trade costs. Model simulations suggest that real income in the median country in the world, and the median country within each bloc, rose by 0.4-0.6%. Finally, we find a modest amount of bloc misalignment: the median country would be better off switching blocs. These results suggest that trade decoupling may not follow trade-driven economic interests.",
-   "summary_zh": "用数据与量化模型测度2015—2023年贸易脱钩，发现跨集团贸易成本上升、集团内下降，实际收入小幅增加。",
-   "title_zh": "与集团博弈",
-   "abstract_zh": "我们采用数据驱动的方法衡量2015-2023年的贸易脱钩。根据其数据推断的与美国和中国的贸易成本变化，国家被分为三组：向美国阵营转移的国家、向中国阵营转移的国家，以及阵营归属未发生变化的国家。我们记录到，虽然跨阵营贸易成本上升，但伴随而来的是阵营内贸易成本下降，平均贸易成本仅小幅下降，与全球贸易韧性相一致。我们使用一个定量模型计算这种贸易成本重构的实际收入效应。模型模拟表明，世界的中位国家以及每个阵营内的中位国家的实际收入上升了0.4-0.6%。最后，我们发现存在适度规模的阵营错配：中位国家如果转换阵营会变得更好。这些结果表明，贸易脱钩可能并不遵循贸易驱动的经济利益。",
-   "tags": [
-    "贸易政策",
-    "供应链",
-    "方法论"
-   ],
-   "extra": {
-    "scholar_name": "Andrei Levchenko",
-    "work_type": "article",
-    "doi": "10.5089/9798229034029.001"
-   }
-  },
-  {
-   "uid": "oa:W4417138609",
-   "source": "scholar",
-   "title": "Accommodating Emerging Giants in the Global Economy",
-   "authors": "Zhuokai Huang, Benny Kleinman, Ernest Liu, Stephen J. Redding",
-   "venue": "IMF Economic Review",
-   "url": "https://doi.org/10.1057/s41308-026-00312-6",
-   "date": "2025-12-01",
-   "abstract": "How has aggregate income and welfare in the United States been affected by globalization and rapid productivity growth in emerging economies?We use the class of constant elasticity trade models to provide quantitative evidence on these questions.We find that reductions in worldwide trade frictions over the period from 1960-2020 reduced the share of the United States in global GDP but raised its aggregate welfare.Similarly, productivity growth in Japan and China led to a decline in the relative income of the United States, but brought aggregate welfare gains from the resulting expansion in global production possibilities.Trade integration and foreign productivity growth have relatively modest effects on domestic income and welfare compared to domestic productivity growth.",
-   "summary_zh": "用恒定弹性贸易模型量化全球化与中日生产率增长对美国的影响，发现美国相对收入下降但总福利上升。",
-   "title_zh": "在全球经济中容纳新兴大国",
-   "abstract_zh": "全球化以及新兴经济体生产率的快速增长如何影响了美国的总体收入和福利？我们使用常弹性贸易模型这一类模型，就这些问题提供定量证据。我们发现，1960—2020年期间全球贸易摩擦的减少降低了美国在全球GDP中的份额，但提高了其总体福利。类似地，日本和中国的生产率增长导致美国相对收入下降，但由此带来的全球生产可能性扩张带来了总体福利收益。与国内生产率增长相比，贸易一体化和外国生产率增长对国内收入和福利的影响相对温和。",
-   "tags": [
-    "贸易弹性",
-    "方法论",
-    "其他"
-   ],
-   "extra": {
-    "scholar_name": "Stephen Redding",
-    "work_type": "article",
-    "doi": "10.1057/s41308-026-00312-6"
-   }
   }
  ],
  "themes": [
@@ -7010,7 +6874,7 @@
    "homepage": "https://economics.harvard.edu/people/oleg-itskhoki",
    "openalex": "A5088518091",
    "s2": "103048638",
-   "items": 8
+   "items": 7
   },
   {
    "name": "Pablo Fajgelbaum",
@@ -7131,7 +6995,7 @@
    "homepage": "https://economics.princeton.edu/people/stephen-j-redding",
    "openalex": "A5014797088",
    "s2": "39668154",
-   "items": 5
+   "items": 4
   },
   {
    "name": "Gene Grossman",
@@ -7164,7 +7028,7 @@
    "homepage": "https://drodrik.scholar.harvard.edu",
    "openalex": "A5113832316",
    "s2": "152414182",
-   "items": 3
+   "items": 2
   },
   {
    "name": "Paul Krugman",
@@ -7175,7 +7039,7 @@
    "homepage": "",
    "openalex": "A5032113724",
    "s2": "33345159",
-   "items": 1
+   "items": 0
   },
   {
    "name": "Chad Bown",
@@ -7241,7 +7105,7 @@
    "homepage": "https://sites.google.com/site/alevchenko00/",
    "openalex": "A5011585023",
    "s2": "2411630865",
-   "items": 2
+   "items": 1
   },
   {
    "name": "Andres Rodriguez-Clare",
@@ -7780,7 +7644,7 @@
    "homepage": "https://kevinhorourke.com",
    "openalex": "A5061638954",
    "s2": "1421860245",
-   "items": 1
+   "items": 0
   },
   {
    "name": "魏尚进",
