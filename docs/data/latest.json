@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02 09:34",
+ "generated_at": "2026-12-03 09:34",
  "window_days": 365,
  "items": [
   {
@@ -11,10 +11,12 @@
    "url": "https://x.com/ChadBown/status/2127443884083183774",
    "date": "2026-11-30",
    "abstract": "RT @DianaVanPatten: 𝗛𝗼𝘄 𝗱𝗼 𝗻𝗲𝘄 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝘀 𝗲𝗻𝘁𝗲𝗿 𝗺𝗮𝗿𝗸𝗲𝘁𝘀⁉️ \n\nOften, 𝗿𝗲𝘁𝗮𝗶𝗹𝗲𝗿𝘀 𝗹𝗲𝗮𝗿𝗻 𝗳𝗿𝗼𝗺 𝗰𝗼𝗻𝘀𝘂𝗺𝗲𝗿𝘀 about what they should stock! \n\nWe develop…",
-   "summary_zh": "",
+   "summary_zh": "RT @DianaVanPatten：新产品是如何进入市场的⁉️\n\n通常，零售商会从消费者那里了解到他们应该备什么货！\n\n我们开发……",
    "title_zh": "",
    "abstract_zh": "",
-   "tags": [],
+   "tags": [
+    "其他"
+   ],
    "extra": {
     "handle": "ChadBown",
     "name": "Chad P. Bown",
@@ -6685,11 +6687,11 @@
  "themes": [
   {
    "tag": "贸易政策",
-   "n": 7
+   "n": 6
   },
   {
    "tag": "供应链",
-   "n": 6
+   "n": 5
   },
   {
    "tag": "全球价值链",
@@ -6708,10 +6710,6 @@
    "n": 2
   },
   {
-   "tag": "贸易协定",
-   "n": 2
-  },
-  {
    "tag": "企业异质性",
    "n": 2
   },
@@ -6726,6 +6724,10 @@
   {
    "tag": "劳动力市场",
    "n": 2
+  },
+  {
+   "tag": "贸易协定",
+   "n": 1
   },
   {
    "tag": "其他",
