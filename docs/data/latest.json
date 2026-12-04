@@ -1,7 +1,135 @@
 {
- "generated_at": "2026-12-03 09:34",
+ "generated_at": "2026-12-04 08:49",
  "window_days": 365,
  "items": [
+  {
+   "uid": "tweet:2128572785047884239",
+   "source": "tweet",
+   "title": "someone just told me they’re deploying HOW TO WIN A TRADE WAR as their 2026 White Elephant gift and the mere thought of that may be the best",
+   "authors": "@ChadBown",
+   "venue": "X (Twitter)",
+   "url": "https://x.com/ChadBown/status/2128572785047884239",
+   "date": "2026-12-03",
+   "abstract": "someone just told me they’re deploying HOW TO WIN A TRADE WAR as their 2026 White Elephant gift and the mere thought of that may be the best present i receive this entire holiday season https://t.co/kjuCfcYaf2",
+   "summary_zh": "刚刚有人告诉我，他们打算把《如何赢得一场贸易战》（HOW TO WIN A TRADE WAR）作为自己2026年的“白象礼物”（White Elephant gift）送出去，而光是想到这一点，可能就是我整个假日季收到的最好的礼物了",
+   "title_zh": "",
+   "abstract_zh": "",
+   "tags": [
+    "贸易战"
+   ],
+   "extra": {
+    "handle": "ChadBown",
+    "name": "Chad P. Bown",
+    "is_retweet": false,
+    "is_reply": false,
+    "likes": 3,
+    "retweets": 0,
+    "views": 405,
+    "created_at": "2026-12-03T19:31:13+00:00",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYo1qBDWkAEfyb4.jpg"
+     }
+    ],
+    "links": [
+     {
+      "tco": "https://t.co/kjuCfcYaf2",
+      "skip": 1,
+      "url": "",
+      "title": "",
+      "domain": "",
+      "image": ""
+     }
+    ],
+    "scholar_name": "Chad Bown"
+   }
+  },
+  {
+   "uid": "tweet:2128308141376811351",
+   "source": "tweet",
+   "title": "It’s always summer somewhere?   Thanks, Australia!!! https://t.co/GakSPUS5tN",
+   "authors": "@ChadBown",
+   "venue": "X (Twitter)",
+   "url": "https://x.com/ChadBown/status/2128308141376811351",
+   "date": "2026-12-03",
+   "abstract": "It’s always summer somewhere? \n\nThanks, Australia!!! https://t.co/GakSPUS5tN",
+   "summary_zh": "总有个地方正值夏天？\n\n谢谢，澳大利亚！！！",
+   "title_zh": "",
+   "abstract_zh": "",
+   "tags": [
+    "其他"
+   ],
+   "extra": {
+    "handle": "ChadBown",
+    "name": "Chad P. Bown",
+    "is_retweet": false,
+    "is_reply": false,
+    "likes": 7,
+    "retweets": 1,
+    "views": 3109,
+    "created_at": "2026-12-03T01:59:37+00:00",
+    "media": [],
+    "links": [
+     {
+      "tco": "https://t.co/GakSPUS5tN",
+      "url": "https://www.theguardian.com/books/ng-interactive/2026/dec/03/anthony-albanese-summer-reading-list-ntwnfb",
+      "title": "Anthony Albanese’s reading list: which six books should the PM be reading this summer?",
+      "domain": "the Guardian",
+      "image": "https://i.guim.co.uk/img/media/b81c07032cdebf716d236b3c85de5f91a343720e/29_64_4596_3677/master/4596.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=de4b879bf03d1066e6ca44b42a2abce0"
+     }
+    ],
+    "scholar_name": "Chad Bown"
+   }
+  },
+  {
+   "uid": "oa:W7242285084",
+   "source": "scholar",
+   "title": "North American Integration Policy in General Equilibrium",
+   "authors": "Stanford University, Kevin Reso, Stephen J. Redding",
+   "venue": "Stanford Digital Repository",
+   "url": "https://doi.org/10.25740/gw804wq9131",
+   "date": "2026-12-02",
+   "abstract": "This thesis studies the nature of economic integration between Canada and the United States and the potential consequences of further Canada-United States policy convergence using a two-country New Keynesian model disciplined by evidence from regional business cycles, final and intermediate goods trade, and sovereign bond markets. A common North American factor accounts for 71 percent of Canadian and 77 percent of US output fluctuations, although substantial border effects and financial market segmentation persist. In the calibrated economy, eliminating frictions in bilateral goods trade raises consumption-equivalent welfare by 2.816 percent in Canada and 0.301 percent in the US. Monetary union, at prevailing trade costs in the calibrated economy, reduces Canadian welfare by 0.066 percent, despite modest US gains. In a synchronization counterfactual, monetary union becomes welfare neutral for Canada only when the common factor explains approximately 96.9 percent of Canadian output variation; the composition of Canada specific disturbances also proves consequential to welfare under monetary union. Monetary union could, however, itself induce further integration along beneficial margins: an additional 2.65 percent reduction in prevailing trade costs attributable to its adoption would offset Canada’s corresponding welfare loss. This thesis highlights the importance of evaluating integrative policies through their broader equilibrium consequences and the additional gains they generate relative to alternative arrangements.",
+   "summary_zh": "用两国新凯恩斯模型评估加美一体化与货币联盟福利，发现贸易摩擦消除收益不对称，货币联盟需配套进一步一体化。",
+   "title_zh": "一般均衡中的北美一体化政策",
+   "abstract_zh": "本论文使用一个由区域经济周期、最终品和中间品贸易以及主权债券市场证据校准的两国新凯恩斯模型，研究加拿大与美国之间经济一体化的性质，以及加拿大—美国政策进一步趋同的潜在后果。一个共同的北美因子解释了加拿大产出波动的71%和美国产出波动的77%，尽管显著的边界效应和金融市场分割仍然存在。在校准经济中，消除双边商品贸易摩擦使加拿大的消费等价福利提高2.816%，美国提高0.301%。在校准经济现行贸易成本下，货币联盟使加拿大福利下降0.066%，尽管美国获得小幅收益。在同步性反事实中，只有当共同因子解释约96.9%的加拿大产出波动时，货币联盟才对加拿大福利中性；加拿大特定扰动的构成也被证明对货币联盟下的福利具有重要影响。然而，货币联盟本身可能沿着有益边际诱发进一步一体化：因其采纳而导致的现行贸易成本额外下降2.65%将抵消加拿大相应的福利损失。本论文强调，应通过更广泛的均衡后果以及一体化政策相对于替代安排所产生的额外收益来评估这些政策的重要性。",
+   "tags": [
+    "贸易政策",
+    "贸易协定"
+   ],
+   "extra": {
+    "scholar_name": "Stephen Redding",
+    "work_type": "dissertation",
+    "doi": "10.25740/gw804wq9131"
+   }
+  },
+  {
+   "uid": "oa:W7136098294",
+   "source": "scholar",
+   "title": "Quantifying the Trade Impact of SPS and TBTs with Product-level Structural Gravity",
+   "authors": "Fabio Artuso, Julian Latimer Clarke, Lionel Fontagné, Mahdi Ghodsi, Santoni, Gianluca",
+   "venue": "HAL (Le Centre pour la Communication Scientifique Directe)",
+   "url": "https://openalex.org/W7136098294",
+   "date": "2026-03-01",
+   "abstract": "Non-tariff measures (NTMs), particularly sanitary and phytosanitary measures (SPS) and technical barriers to trade (TBTs), have become essential components of climate, industrial, and regulatory policies and affect the majority of global trade. However, it is generally challenging to quantify their effects on trade using a standard gravity model, due to their generally non-discriminatory nature. Using a multistage structural gravity estimation strategy combined with a control-function correction for endogeneity, we estimate the trade elasticities and ad valorem equivalents of NTMs at the HS6 level for over 5,000 products. Our results reveal significant heterogeneity in tariff-equivalent NTM effects, especially in environmentally relevant sectors, such as clean technologies and electric vehicles. These estimates can inform regulatory impact assessments and general-equilibrium analyses of climate-aligned trade policies.",
+   "summary_zh": "基于HS6产品层面结构引力模型，估计SPS/TBT的贸易弹性与从价等值，发现环境相关行业异质性显著。",
+   "title_zh": "用产品层面结构引力模型量化SPS与TBT的贸易影响",
+   "abstract_zh": "非关税措施（NTMs），尤其是卫生与植物卫生措施（SPS）和技术性贸易壁垒（TBTs），已成为气候、产业和监管政策的重要组成部分，并影响全球贸易的多数。然而，由于其通常具有非歧视性质，使用标准引力模型量化其对贸易的影响通常具有挑战性。我们采用多阶段结构引力估计策略，并结合对内生性的控制函数校正，估计了超过5,000种产品在HS6层面的贸易弹性和非关税措施的从价等值。我们的结果揭示了关税等值非关税措施效应存在显著异质性，尤其是在环境相关部门，如清洁技术和电动汽车。这些估计可为监管影响评估以及对与气候目标一致的贸易政策的一般均衡分析提供信息。",
+   "tags": [
+    "贸易政策",
+    "贸易弹性",
+    "方法论"
+   ],
+   "extra": {
+    "scholar_name": "Lionel Fontagne",
+    "work_type": "preprint",
+    "doi": "",
+    "versions": [
+     "scholar"
+    ]
+   }
+  },
   {
    "uid": "tweet:2127443884083183774",
    "source": "tweet",
@@ -5478,29 +5606,6 @@
    }
   },
   {
-   "uid": "oa:W7136098294",
-   "source": "scholar",
-   "title": "Quantifying the Trade Impact of SPS and TBTs with Product-level Structural Gravity",
-   "authors": "Fabio Artuso, Julian Latimer Clarke, Lionel Fontagné, Mahdi Ghodsi, Santoni, Gianluca",
-   "venue": "HAL (Le Centre pour la Communication Scientifique Directe)",
-   "url": "https://openalex.org/W7136098294",
-   "date": "2026-03-01",
-   "abstract": "Non-tariff measures (NTMs), particularly sanitary and phytosanitary measures (SPS) and technical barriers to trade (TBTs), have become essential components of climate, industrial, and regulatory policies and affect the majority of global trade. However, it is generally challenging to quantify their effects on trade using a standard gravity model, due to their generally non-discriminatory nature. Using a multistage structural gravity estimation strategy combined with a control-function correction for endogeneity, we estimate the trade elasticities and ad valorem equivalents of NTMs at the HS6 level for over 5,000 products. Our results reveal significant heterogeneity in tariff-equivalent NTM effects, especially in environmentally relevant sectors, such as clean technologies and electric vehicles. These estimates can inform regulatory impact assessments and general-equilibrium analyses of climate-aligned trade policies.",
-   "summary_zh": "基于HS6产品层面结构引力模型，估计SPS/TBT的贸易弹性与从价等值，发现环境相关行业异质性显著。",
-   "title_zh": "用产品层面结构引力模型量化SPS与TBT的贸易影响",
-   "abstract_zh": "非关税措施（NTMs），尤其是卫生与植物卫生措施（SPS）和技术性贸易壁垒（TBTs），已成为气候、产业和监管政策的重要组成部分，并影响全球贸易的多数。然而，由于其通常具有非歧视性质，使用标准引力模型量化其对贸易的影响通常具有挑战性。我们采用多阶段结构引力估计策略，并结合对内生性的控制函数校正，估计了超过5,000种产品在HS6层面的贸易弹性和非关税措施的从价等值。我们的结果揭示了关税等值非关税措施效应存在显著异质性，尤其是在环境相关部门，如清洁技术和电动汽车。这些估计可为监管影响评估以及对与气候目标一致的贸易政策的一般均衡分析提供信息。",
-   "tags": [
-    "贸易政策",
-    "贸易弹性",
-    "方法论"
-   ],
-   "extra": {
-    "scholar_name": "Lionel Fontagne",
-    "work_type": "preprint",
-    "doi": ""
-   }
-  },
-  {
    "uid": "oa:W7135160346",
    "source": "scholar",
    "title": "Air Service Agreements, Connectivity and Emissions",
@@ -6687,7 +6792,7 @@
  "themes": [
   {
    "tag": "贸易政策",
-   "n": 6
+   "n": 7
   },
   {
    "tag": "供应链",
@@ -6704,6 +6809,10 @@
   {
    "tag": "出口管制",
    "n": 3
+  },
+  {
+   "tag": "贸易协定",
+   "n": 2
   },
   {
    "tag": "产业政策",
@@ -6724,10 +6833,6 @@
   {
    "tag": "劳动力市场",
    "n": 2
-  },
-  {
-   "tag": "贸易协定",
-   "n": 1
   },
   {
    "tag": "其他",
@@ -6997,7 +7102,7 @@
    "homepage": "https://economics.princeton.edu/people/stephen-j-redding",
    "openalex": "A5014797088",
    "s2": "39668154",
-   "items": 4
+   "items": 5
   },
   {
    "name": "Gene Grossman",
@@ -7052,7 +7157,7 @@
    "homepage": "",
    "openalex": "A5013651639",
    "s2": "46221253",
-   "items": 59
+   "items": 61
   },
   {
    "name": "Douglas Irwin",
