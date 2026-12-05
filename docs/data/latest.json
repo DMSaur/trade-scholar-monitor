@@ -1,7 +1,45 @@
 {
- "generated_at": "2026-12-04 09:33",
+ "generated_at": "2026-12-05 09:35",
  "window_days": 365,
  "items": [
+  {
+   "uid": "tweet:2128832949160202359",
+   "source": "tweet",
+   "title": "Today's Nvidia scandal over export controls has reminded me one of my favorite projects, which culminated in this episode of @Trade__Talks: ",
+   "authors": "@ChadBown",
+   "venue": "X (Twitter)",
+   "url": "https://x.com/ChadBown/status/2128832949160202359",
+   "date": "2026-12-04",
+   "abstract": "Today's Nvidia scandal over export controls has reminded me one of my favorite projects, which culminated in this episode of @Trade__Talks: \n\nTHE COLD WAR SCANDAL OVER EXPORT CONTROLS\n(Ep. 176, January 29, 2023)\n\nIn the 1980s, companies from Japan and Norway conspired to leak submarine technology to the Soviet Union...\nhttps://t.co/nfPwv9WD22",
+   "summary_zh": "今天围绕出口管制的英伟达（Nvidia）丑闻，让我想起了我最喜欢的项目之一，该项目的最终成果是 @Trade__Talks 的这期节目：\n\n冷战出口管制丑闻\n（第176期，2023年1月29日）\n\n20世纪80年代，日本和挪威的公司合谋向苏联泄露潜艇技术……",
+   "title_zh": "",
+   "abstract_zh": "",
+   "tags": [
+    "出口管制",
+    "贸易史"
+   ],
+   "extra": {
+    "handle": "ChadBown",
+    "name": "Chad P. Bown",
+    "is_retweet": false,
+    "is_reply": false,
+    "likes": 1,
+    "retweets": 1,
+    "views": 546,
+    "created_at": "2026-12-04T12:45:01+00:00",
+    "media": [],
+    "links": [
+     {
+      "tco": "https://t.co/nfPwv9WD22",
+      "url": "https://tradetalkspodcast.com/podcast/176-the-cold-war-scandal-over-export-controls/",
+      "title": "176. The Cold War scandal over export controls",
+      "domain": "Trade Talks",
+      "image": "https://tradetalkspodcast.com/wp-content/uploads/2023/01/twitter-1.png"
+     }
+    ],
+    "scholar_name": "Chad Bown"
+   }
+  },
   {
    "uid": "tweet:2128572785047884239",
    "source": "tweet",
@@ -7157,7 +7195,7 @@
    "homepage": "",
    "openalex": "A5013651639",
    "s2": "46221253",
-   "items": 61
+   "items": 62
   },
   {
    "name": "Douglas Irwin",
