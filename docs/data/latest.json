@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05 09:35",
+ "generated_at": "2026-12-06 09:34",
  "window_days": 365,
  "items": [
   {
@@ -121,6 +121,29 @@
    }
   },
   {
+   "uid": "oa:W7242575671",
+   "source": "scholar",
+   "title": "Too Big to Bind? China’s Rise and the Fragility of Trade Cooperation",
+   "authors": "Ahmad Lashkaripour",
+   "venue": "CESifo",
+   "url": "https://doi.org/10.65864/p6dygww67c",
+   "date": "2026-12-03",
+   "abstract": "We develop a scalable and tractable framework to measure the fragility of trade cooperation through its weakest link: the country whose strategic gains from deviation are largest relative to potential losses from retaliation. To recover these gains and losses, we derive exact and empirically implementable optimal policy formulas that hold under arbitrary foreign policy, scale economies, imperfect labor mobility, and spillovers across industries. These formulas reduce the task of computing a global trade war, involving hundreds of thousands of policy variables, to a system of equations in observable shares and elasticities, bypassing high-dimensional optimization. Applying this framework to 84 economies from 1995 to 2024, we find that trade cooperation becomes substantially more fragile. The weakest link shifts to China, whose potential losses from retaliation fall by almost an order of magnitude after 2004. Prevailing restrictions on industrial subsidies contribute to this fragility, with little effect on cross-border externalities.",
+   "summary_zh": "构建可计算框架测算贸易合作脆弱性，发现最薄弱环节转向中国，报复损失大幅下降。",
+   "title_zh": "太大而难以约束？中国的崛起与贸易合作的脆弱性",
+   "abstract_zh": "我们构建了一个可扩展且易处理的框架，通过贸易合作的最薄弱环节——偏离的战略收益相对于报复的潜在损失最大的国家——来衡量贸易合作的脆弱性。为恢复这些收益和损失，我们推导出精确且可在实证中实施的最优政策公式，这些公式在任意外国政策、规模经济、不完全劳动力流动和跨行业溢出下均成立。这些公式将涉及数十万个政策变量的全球贸易战计算任务，简化为一个由可观测份额和弹性构成的方程组，从而绕过高维优化。将该框架应用于1995年至2024年的84个经济体，我们发现贸易合作变得显著更加脆弱。最薄弱环节转向中国，其在2004年之后来自报复的潜在损失下降了近一个数量级。现行对工业补贴的限制加剧了这种脆弱性，而跨境外部性几乎没有受到影响。",
+   "tags": [
+    "贸易战",
+    "贸易政策",
+    "产业政策"
+   ],
+   "extra": {
+    "scholar_name": "Ahmad Lashkaripour",
+    "work_type": "report",
+    "doi": "10.65864/p6dygww67c"
+   }
+  },
+  {
    "uid": "oa:W7242285084",
    "source": "scholar",
    "title": "North American Integration Policy in General Equilibrium",
@@ -140,6 +163,29 @@
     "scholar_name": "Stephen Redding",
     "work_type": "dissertation",
     "doi": "10.25740/gw804wq9131"
+   }
+  },
+  {
+   "uid": "oa:W7242644134",
+   "source": "scholar",
+   "title": "Industrial Policy and Critical Minerals: Trade and Investment Dynamics in Asia and the Pacific",
+   "authors": "Simon J. Evenett, Fernando Martin, Ana Elena Sancho",
+   "venue": "报告",
+   "url": "https://doi.org/10.22617/wps260561-2",
+   "date": "2026-12-01",
+   "abstract": "Economies in Asia and the Pacific are reshaping critical‑mineral supply chains. Using new evidence from trade, foreign direct investment/mergers and acquisitions, and econometric data, this paper shows subsidies work with lags, facilitation works fast, and export controls attract foreign investment only when foundations are strong—in governance, infrastructure, and open, predictable investment regimes. The result is a concise playbook to turn resource endowments into competitive mid/downstream capacity.",
+   "summary_zh": "基于贸易、FDI与计量数据，分析亚太关键矿产产业政策对贸易投资的影响，发现补贴滞后、便利化快，出口管制需强基础才吸引外资。",
+   "title_zh": "产业政策与关键矿产：亚太地区的贸易与投资动态",
+   "abstract_zh": "亚太经济体正在重塑关键矿产供应链。本文利用来自贸易、外商直接投资/并购以及计量经济学数据的新证据表明，补贴的效应存在滞后，便利化措施见效较快，而出口管制只有在治理、基础设施以及开放、可预测的投资制度等基础稳固时才会吸引外国投资。其成果是一份简明的行动指南，用于将资源禀赋转化为具有竞争力的中下游产能。",
+   "tags": [
+    "供应链",
+    "出口管制",
+    "产业政策"
+   ],
+   "extra": {
+    "scholar_name": "Simon Evenett",
+    "work_type": "report",
+    "doi": "10.22617/wps260561-2"
    }
   },
   {
@@ -6830,11 +6876,19 @@
  "themes": [
   {
    "tag": "贸易政策",
-   "n": 7
+   "n": 8
   },
   {
    "tag": "供应链",
-   "n": 5
+   "n": 6
+  },
+  {
+   "tag": "产业政策",
+   "n": 4
+  },
+  {
+   "tag": "出口管制",
+   "n": 4
   },
   {
    "tag": "全球价值链",
@@ -6845,15 +6899,7 @@
    "n": 3
   },
   {
-   "tag": "出口管制",
-   "n": 3
-  },
-  {
    "tag": "贸易协定",
-   "n": 2
-  },
-  {
-   "tag": "产业政策",
    "n": 2
   },
   {
@@ -6873,7 +6919,7 @@
    "n": 2
   },
   {
-   "tag": "其他",
+   "tag": "贸易战",
    "n": 1
   }
  ],
@@ -7371,7 +7417,7 @@
    "homepage": "https://economics.indiana.edu/about/faculty/lashkaripour-ahmad.html",
    "openalex": "A5074283348",
    "s2": "119096870",
-   "items": 2
+   "items": 3
   },
   {
    "name": "Ina Simonovska",
@@ -7701,7 +7747,7 @@
    "homepage": "https://www.simon-evenett.com/",
    "openalex": "A5050765674",
    "s2": "103118501",
-   "items": 3
+   "items": 4
   },
   {
    "name": "Caroline Freund",
