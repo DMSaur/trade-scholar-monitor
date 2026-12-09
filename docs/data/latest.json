@@ -1,7 +1,138 @@
 {
- "generated_at": "2026-12-08 09:34",
+ "generated_at": "2026-12-09 09:38",
  "window_days": 365,
  "items": [
+  {
+   "uid": "tweet:2130422580167237689",
+   "source": "tweet",
+   "title": "Thanks to the Foreign, Commonwealth and Development Office for the invitation to join their AMAZING Economics Conference 2026, “Growth &amp;",
+   "authors": "@ChadBown",
+   "venue": "X (Twitter)",
+   "url": "https://x.com/ChadBown/status/2130422580167237689",
+   "date": "2026-12-08",
+   "abstract": "Thanks to the Foreign, Commonwealth and Development Office for the invitation to join their AMAZING Economics Conference 2026, “Growth &amp; Prosperity in an Age of Hard Power.” https://t.co/vRIHCfGZZM",
+   "summary_zh": "感谢外交、联邦和发展事务部（Foreign, Commonwealth and Development Office）邀请我参加他们令人惊叹的2026年经济学会议——“硬实力时代的增长与繁荣”。",
+   "title_zh": "",
+   "abstract_zh": "",
+   "tags": [
+    "其他"
+   ],
+   "extra": {
+    "handle": "ChadBown",
+    "name": "Chad P. Bown",
+    "is_retweet": false,
+    "is_reply": false,
+    "likes": 3,
+    "retweets": 0,
+    "views": 523,
+    "created_at": "2026-12-08T22:01:39+00:00",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZDICW1XEAE7-1u.jpg"
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZDICXCWEAAfPMb.jpg"
+     }
+    ],
+    "links": [
+     {
+      "tco": "https://t.co/vRIHCfGZZM",
+      "skip": 1,
+      "url": "",
+      "title": "",
+      "domain": "",
+      "image": ""
+     }
+    ],
+    "scholar_name": "Chad Bown"
+   }
+  },
+  {
+   "uid": "tweet:2130325864839549257",
+   "source": "tweet",
+   "title": "RT @ProSyn: Dani Rodrik calls for new disclosure and attribution practices to distinguish between human and machine work. https://t.co/zpvs…",
+   "authors": "@rodrikdani",
+   "venue": "X (Twitter)",
+   "url": "https://x.com/rodrikdani/status/2130325864839549257",
+   "date": "2026-12-08",
+   "abstract": "RT @ProSyn: Dani Rodrik calls for new disclosure and attribution practices to distinguish between human and machine work. https://t.co/zpvs…",
+   "summary_zh": "转发 @ProSyn：丹尼·罗德里克（Dani Rodrik）呼吁采用新的披露与归属实践，以区分人类工作与机器工作。…",
+   "title_zh": "",
+   "abstract_zh": "",
+   "tags": [
+    "劳动力市场",
+    "方法论"
+   ],
+   "extra": {
+    "handle": "rodrikdani",
+    "name": "Dani Rodrik",
+    "is_retweet": true,
+    "is_reply": false,
+    "likes": 0,
+    "retweets": 2,
+    "views": 271,
+    "created_at": "2026-12-08T15:37:20+00:00",
+    "media": [],
+    "links": [
+     {
+      "tco": "https://t.co/zpvs",
+      "url": "https://t.co/zpvs",
+      "title": "X / ?",
+      "domain": "t.co",
+      "image": ""
+     }
+    ],
+    "scholar_name": "Dani Rodrik"
+   }
+  },
+  {
+   "uid": "oa:W7113186290",
+   "source": "scholar",
+   "title": "Markets and Markups: Evidence on the Rising Market Power of Exporters from China",
+   "authors": "G. Corsetti, Meredith A. Crowley, L. Han, H. Song",
+   "venue": "Journal of Political Economy Macroeconomics",
+   "url": "https://doi.org/10.1086/745266",
+   "date": "2026-12-07",
+   "abstract": "The Chinese share of global product markets rose sharply over the last quarter century. Using Chinese customs data from 2000–2014, we show that this expansion coincided with a substantial rise in pricing-to-market. Markup elasticities to exchange rates nearly tripled, with more pronounced increases for highly differentiated products, goods with higher import penetration in destination countries, and products sold by larger firms. To identify these patterns, we develop a new estimator of markup elasticities that controls for marginal costs and endogenous market selection and a new classification of product differentiation based on Chinese linguistics.",
+   "summary_zh": "用中国海关数据发现出口扩张伴随按市场定价上升，汇率加成弹性近三倍，并开发新估计法。",
+   "title_zh": "市场与加成：中国出口商市场势力上升的证据",
+   "abstract_zh": "过去四分之一世纪，中国在全球产品市场中的份额急剧上升。利用2000—2014年中国海关数据，我们表明这一扩张与按市场定价的大幅上升同时发生。加成对汇率的弹性几乎增至三倍，且对于高度差异化产品、在目的国进口渗透率更高的商品以及由较大企业销售的产品，增幅更为明显。为识别这些模式，我们开发了一种新的加成弹性估计量，控制边际成本和内生市场选择，并基于中国语言学提出了一种新的产品差异化分类。",
+   "tags": [
+    "汇率",
+    "企业异质性",
+    "方法论"
+   ],
+   "extra": {
+    "scholar_name": "Meredith Crowley",
+    "work_type": "article",
+    "doi": "10.1086/745266"
+   }
+  },
+  {
+   "uid": "oa:W3165559281",
+   "source": "scholar",
+   "title": "The Rise of Agribusinesses and its Distributional Consequences",
+   "authors": "Swati Dhingra, Silvana Tenreyro",
+   "venue": "Journal of Political Economy Macroeconomics",
+   "url": "https://doi.org/10.1086/745263",
+   "date": "2026-12-07",
+   "abstract": "Crops are often modelled as homogenous products that are exchanged in perfectly competitive markets. While this may be true of world commodity markets, smallholder farmers face high trade barriers in selling their crops at home and abroad. Selling to agribusinesses with better intermediation technologies can enable smallholder farmers to overcome these barriers. This has provided a rationale for policies encouraging agribusinesses. We document the reliance of farmers on intermediaries and find that farmers selling to agribusinesses differ systematically from others. We incorporate these stylised facts into a flexible theoretical framework to study the aggregate and distributional consequences of the rise of agribusinesses. The rise of agribusinesses brings productivity gains to farmers, but it also skews the distribution of buyers of farm produce towards larger firms with greater buyer power. Taking the theory to data, we quantify behind-the-border barriers to trade embedded in a national policy which encouraged agribusiness participation. We combine this with microdata on household-crop incomes and find that the policy led to a reduction in incomes of small farmers. Losses were concentrated among farmers who sold to agribusinesses and in villages with a comparative advantage in policy-affected crops. On average, their incomes fell by 6 per cent with no offsetting gains in non-farm channels of income. Profit margins of agribusinesses specialised in policy-affected crops rose, in line with the theoretical channel. The findings contribute to the academic and policy debate on the impacts of integration and market power on the size and distribution of the welfare gains from trade.",
+   "summary_zh": "研究农业综合企业崛起对小农收入的分配影响，构建理论框架并量化国内政策中的贸易壁垒，发现小农收入平均下降6%。",
+   "title_zh": "农业综合企业的崛起及其分配后果",
+   "abstract_zh": "农作物常被建模为在完全竞争市场中交换的同质产品。虽然这可能适用于世界大宗商品市场，但小农在国内和国外销售其农作物时面临高贸易壁垒。销售给具有更好中介技术的农业综合企业可以使小农克服这些壁垒。这为鼓励农业综合企业的政策提供了理由。我们记录了农民对中间商的依赖，并发现向农业综合企业销售的农民与其他农民存在系统性差异。我们将这些典型事实纳入一个灵活的理论框架，以研究农业综合企业崛起的总体和分配后果。农业综合企业的崛起给农民带来生产率收益，但也使农产品买方分布向具有更大买方势力的较大企业倾斜。将理论应用于数据，我们量化了一项鼓励农业综合企业参与的国家政策中所嵌入的边境后贸易壁垒。我们将其与家庭作物收入微观数据相结合，发现该政策导致小农收入减少。损失集中在向农业综合企业销售的农民以及在对政策受影响作物具有比较优势的村庄。平均而言，他们的收入下降了6%，而非农收入渠道没有抵消性收益。专门经营政策受影响作物的农业综合企业的利润率上升，与理论渠道一致。这些发现有助于关于一体化与市场势力对贸易福利收益规模和分配影响的学术和政策辩论。",
+   "tags": [
+    "贸易政策",
+    "产业政策",
+    "供应链"
+   ],
+   "extra": {
+    "scholar_name": "Swati Dhingra",
+    "work_type": "article",
+    "doi": "10.1086/745263"
+   }
+  },
   {
    "uid": "tweet:2128832949160202359",
    "source": "tweet",
@@ -6876,15 +7007,15 @@
  "themes": [
   {
    "tag": "贸易政策",
-   "n": 8
+   "n": 9
   },
   {
    "tag": "供应链",
-   "n": 6
+   "n": 7
   },
   {
    "tag": "产业政策",
-   "n": 4
+   "n": 5
   },
   {
    "tag": "出口管制",
@@ -6895,6 +7026,14 @@
    "n": 4
   },
   {
+   "tag": "企业异质性",
+   "n": 3
+  },
+  {
+   "tag": "方法论",
+   "n": 3
+  },
+  {
    "tag": "贸易弹性",
    "n": 3
   },
@@ -6903,15 +7042,7 @@
    "n": 2
   },
   {
-   "tag": "企业异质性",
-   "n": 2
-  },
-  {
    "tag": "关税",
-   "n": 2
-  },
-  {
-   "tag": "方法论",
    "n": 2
   },
   {
@@ -6919,7 +7050,7 @@
    "n": 2
   },
   {
-   "tag": "贸易战",
+   "tag": "汇率",
    "n": 1
   }
  ],
@@ -7219,7 +7350,7 @@
    "homepage": "https://drodrik.scholar.harvard.edu",
    "openalex": "A5113832316",
    "s2": "152414182",
-   "items": 2
+   "items": 3
   },
   {
    "name": "Paul Krugman",
@@ -7241,7 +7372,7 @@
    "homepage": "",
    "openalex": "A5013651639",
    "s2": "46221253",
-   "items": 62
+   "items": 63
   },
   {
    "name": "Douglas Irwin",
@@ -7681,7 +7812,7 @@
    "homepage": "https://swatidhingra.com",
    "openalex": "A5101117408",
    "s2": "33447527",
-   "items": 1
+   "items": 2
   },
   {
    "name": "Thomas Sampson",
@@ -7714,7 +7845,7 @@
    "homepage": "https://www.janeway.econ.cam.ac.uk/person/meredith-crowley",
    "openalex": "A5054470044",
    "s2": "32251015",
-   "items": 0
+   "items": 1
   },
   {
    "name": "Alan Spearot",
