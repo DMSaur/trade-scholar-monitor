@@ -1,7 +1,42 @@
 {
- "generated_at": "2026-12-09 09:38",
+ "generated_at": "2026-12-10 09:33",
  "window_days": 365,
  "items": [
+  {
+   "uid": "tweet:2130719880551043136",
+   "source": "tweet",
+   "title": "Here is the link:  https://t.co/tWTABbTCjg",
+   "authors": "@itskhoki",
+   "venue": "X (Twitter)",
+   "url": "https://x.com/itskhoki/status/2130719880551043136",
+   "date": "2026-12-09",
+   "abstract": "Here is the link:\n\nhttps://t.co/tWTABbTCjg",
+   "summary_zh": "这是链接：",
+   "title_zh": "",
+   "abstract_zh": "",
+   "tags": [],
+   "extra": {
+    "handle": "ItsKhoki",
+    "name": "Oleg Itskhoki",
+    "is_retweet": false,
+    "is_reply": false,
+    "likes": 63,
+    "retweets": 9,
+    "views": 4199,
+    "created_at": "2026-12-09T17:43:01+00:00",
+    "media": [],
+    "links": [
+     {
+      "tco": "https://t.co/tWTABbTCjg",
+      "url": "https://www.dropbox.com/scl/fi/33cl9w9gib870ro2p2nbr/calculus_in_economics.pdf?rlkey=t7xe2fovmvbb69dtg2w2cka1r&amp;st=1yaa6tad&amp;dl=0",
+      "title": "Dropbox - 400",
+      "domain": "dropbox.com",
+      "image": ""
+     }
+    ],
+    "scholar_name": "Oleg Itskhoki"
+   }
+  },
   {
    "uid": "tweet:2130422580167237689",
    "source": "tweet",
@@ -6979,29 +7014,6 @@
     "work_type": "reference-entry",
     "doi": "10.1093/acrefore/9780190625979.013.1014"
    }
-  },
-  {
-   "uid": "oa:W4417226563",
-   "source": "scholar",
-   "title": "Forecasting the Impact of the EU Deforestation Regulation (EUDR) on Asia-Pacific Forest Product Trade",
-   "authors": "Yuanhui Hu, Qian Meng, Neng Chen, Yuan Mei, Jie Xia",
-   "venue": "American Journal of Environmental and Resource Economics",
-   "url": "https://doi.org/10.11648/j.ajere.20251004.14",
-   "date": "2025-12-09",
-   "abstract": "This study provides a comprehensive, quantitative forecast of the dynamic impact of the European Union Deforestation Regulation (EUDR) on forest product exports from nine major Asia-Pacific economies to the EU market. To address the complexity of this policy shock, we develop a novel two-stage forecasting framework that integrates LASSO regression for high-dimensional variable selection with OLS modeling. This approach generates dynamic monthly projections from October 2025 to December 2027, simulating the policy’s effect by combining a historical proxy from the European Union Timber Regulation (EUTR) with a calibrated “intensity multiplier” based on the EUDR country-risk classification. Our projections reveal a distinct multi-phase adjustment process across the region: an immediate, sharp contraction in Q4 2025, followed by a period of significant volatility and supply chain disruption throughout 2026, and an uneven recovery in 2027. The findings underscore substantial heterogeneity in impacts driven by the EUDR risk-based framework. Standard-risk countries, such as Indonesia and Malaysia, are projected to face severe volatility and suppressed growth trajectories, with Malaysia’s exports showing particular vulnerability. In contrast, some smaller, low-risk nations like the Philippines may capitalize on a substitution effect, gaining market share as larger suppliers struggle with compliance. The study concludes that the EUDR acts as a powerful disruptive force, reshaping competitive dynamics and necessitating urgent policy responses, including enhanced traceability infrastructure and strategic market diversification, for Asia-Pacific exporters.",
-   "summary_zh": "构建LASSO-OLS两阶段预测框架，模拟EUDR对九大亚太经济体林产品对欧出口的动态影响，发现先收缩、后波动、再分化复苏。",
-   "title_zh": "预测欧盟森林砍伐条例（EUDR）对亚太林产品贸易的影响",
-   "abstract_zh": "本研究对欧盟毁林法规（EUDR）对九个亚太经济体向欧盟市场林产品出口的动态影响进行了全面的量化预测。为应对这一政策冲击的复杂性，我们构建了一个新颖的两阶段预测框架，将用于高维变量选择的LASSO回归与OLS建模相结合。该方法生成了2025年10月至2027年12月的动态月度预测，通过将来自欧盟木材法规（EUTR）的历史代理变量与基于EUDR国家风险分类校准的“强度乘数”相结合，模拟该政策的效果。我们的预测揭示了该地区一个明显的多阶段调整过程：2025年第四季度立即急剧收缩，随后2026年全年出现显著波动和供应链中断，并在2027年出现不均衡复苏。研究结果强调了由EUDR基于风险的框架所驱动的影响的显著异质性。标准风险国家，如印度尼西亚和马来西亚，预计将面临严重波动和受抑制的增长轨迹，其中马来西亚的出口尤其脆弱。相比之下，一些较小的低风险国家，如菲律宾，可能利用替代效应，在较大供应国难以合规时获得市场份额。研究得出结论，EUDR是一股强大的颠覆性力量，重塑竞争动态，并使得亚太出口商亟需采取紧急政策应对，包括加强可追溯性基础设施和战略性市场多元化。",
-   "tags": [
-    "贸易政策",
-    "供应链",
-    "方法论"
-   ],
-   "extra": {
-    "scholar_name": "梅源",
-    "work_type": "article",
-    "doi": "10.11648/j.ajere.20251004.14"
-   }
   }
  ],
  "themes": [
@@ -7196,7 +7208,7 @@
    "homepage": "https://economics.harvard.edu/people/oleg-itskhoki",
    "openalex": "A5088518091",
    "s2": "103048638",
-   "items": 7
+   "items": 8
   },
   {
    "name": "Pablo Fajgelbaum",
@@ -8087,7 +8099,7 @@
    "homepage": "https://sites.google.com/site/meiyecon/",
    "openalex": "A5040443438",
    "s2": "145451976",
-   "items": 2
+   "items": 1
   },
   {
    "name": "田媛",
