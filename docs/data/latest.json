@@ -1,7 +1,106 @@
 {
- "generated_at": "2026-12-11 09:33",
+ "generated_at": "2026-12-12 09:38",
  "window_days": 365,
  "items": [
+  {
+   "uid": "tweet:2131480624427122930",
+   "source": "tweet",
+   "title": "RT @kielinstitute: It was great having you!",
+   "authors": "@ChadBown",
+   "venue": "X (Twitter)",
+   "url": "https://x.com/ChadBown/status/2131480624427122930",
+   "date": "2026-12-11",
+   "abstract": "RT @kielinstitute: It was great having you!",
+   "summary_zh": "转发 @kielinstitute：很高兴有你在！",
+   "title_zh": "",
+   "abstract_zh": "",
+   "tags": [
+    "其他"
+   ],
+   "extra": {
+    "handle": "ChadBown",
+    "name": "Chad P. Bown",
+    "is_retweet": true,
+    "is_reply": false,
+    "likes": 0,
+    "retweets": 1,
+    "views": 62,
+    "created_at": "2026-12-11T20:05:56+00:00",
+    "media": [],
+    "scholar_name": "Chad Bown"
+   }
+  },
+  {
+   "uid": "tweet:2131475544705519675",
+   "source": "tweet",
+   "title": "RT @julianhinz: Thanks to you @ChadBown for spending such an insightful and fun day with us!",
+   "authors": "@ChadBown",
+   "venue": "X (Twitter)",
+   "url": "https://x.com/ChadBown/status/2131475544705519675",
+   "date": "2026-12-11",
+   "abstract": "RT @julianhinz: Thanks to you @ChadBown for spending such an insightful and fun day with us!",
+   "summary_zh": "RT @julianhinz：感谢你 @ChadBown 与我们共度了如此富有洞见又充满乐趣的一天！",
+   "title_zh": "",
+   "abstract_zh": "",
+   "tags": [
+    "其他"
+   ],
+   "extra": {
+    "handle": "ChadBown",
+    "name": "Chad P. Bown",
+    "is_retweet": true,
+    "is_reply": false,
+    "likes": 0,
+    "retweets": 2,
+    "views": 67,
+    "created_at": "2026-12-11T19:45:45+00:00",
+    "media": [],
+    "scholar_name": "Chad Bown"
+   }
+  },
+  {
+   "uid": "tweet:2131297961900667188",
+   "source": "tweet",
+   "title": "Thanks to @JulianHinz and the amazing team @KielInstitute for offering my first chance to chat with 🇩🇪 Berlin 🇩🇪 about HOW TO WIN A TRADE WA",
+   "authors": "@ChadBown",
+   "venue": "X (Twitter)",
+   "url": "https://x.com/ChadBown/status/2131297961900667188",
+   "date": "2026-12-11",
+   "abstract": "Thanks to @JulianHinz and the amazing team @KielInstitute for offering my first chance to chat with 🇩🇪 Berlin 🇩🇪 about HOW TO WIN A TRADE WAR.  What a great day!!! https://t.co/61oixUdxJr",
+   "summary_zh": "感谢 @JulianHinz 和 @KielInstitute 出色的团队，让我第一次有机会与🇩🇪柏林🇩🇪聊聊“如何赢得一场贸易战”。多么棒的一天！！！",
+   "title_zh": "",
+   "abstract_zh": "",
+   "tags": [
+    "贸易战"
+   ],
+   "extra": {
+    "handle": "ChadBown",
+    "name": "Chad P. Bown",
+    "is_retweet": false,
+    "is_reply": false,
+    "likes": 14,
+    "retweets": 2,
+    "views": 2505,
+    "created_at": "2026-12-11T08:00:06+00:00",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZPkL2DWcAAulOA.jpg"
+     }
+    ],
+    "links": [
+     {
+      "tco": "https://t.co/61oixUdxJr",
+      "skip": 1,
+      "url": "",
+      "title": "",
+      "domain": "",
+      "image": ""
+     }
+    ],
+    "scholar_name": "Chad Bown"
+   }
+  },
   {
    "uid": "tweet:2130719880551043136",
    "source": "tweet",
@@ -7384,7 +7483,7 @@
    "homepage": "",
    "openalex": "A5013651639",
    "s2": "46221253",
-   "items": 63
+   "items": 66
   },
   {
    "name": "Douglas Irwin",
