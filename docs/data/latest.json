@@ -1,7 +1,36 @@
 {
- "generated_at": "2026-12-15 09:34",
+ "generated_at": "2026-12-16 09:34",
  "window_days": 365,
  "items": [
+  {
+   "uid": "tweet:2132893371161014471",
+   "source": "tweet",
+   "title": "RT @kielinstitute: 🎥 European carmakers face two China challenges: excessive imports and dependence on key inputs. Why one tool won't be en…",
+   "authors": "@ChadBown",
+   "venue": "X (Twitter)",
+   "url": "https://x.com/ChadBown/status/2132893371161014471",
+   "date": "2026-12-15",
+   "abstract": "RT @kielinstitute: 🎥 European carmakers face two China challenges: excessive imports and dependence on key inputs. Why one tool won't be en…",
+   "summary_zh": "转发 @kielinstitute：🎥 欧洲汽车制造商面临两项中国挑战：进口过多以及对关键投入品的依赖。为什么一种工具不会足…",
+   "title_zh": "",
+   "abstract_zh": "",
+   "tags": [
+    "供应链",
+    "贸易政策"
+   ],
+   "extra": {
+    "handle": "ChadBown",
+    "name": "Chad P. Bown",
+    "is_retweet": true,
+    "is_reply": false,
+    "likes": 0,
+    "retweets": 2,
+    "views": 65,
+    "created_at": "2026-12-15T17:39:41+00:00",
+    "media": [],
+    "scholar_name": "Chad Bown"
+   }
+  },
   {
    "uid": "tweet:2131480624427122930",
    "source": "tweet",
@@ -7483,7 +7512,7 @@
    "homepage": "",
    "openalex": "A5013651639",
    "s2": "46221253",
-   "items": 66
+   "items": 67
   },
   {
    "name": "Douglas Irwin",
