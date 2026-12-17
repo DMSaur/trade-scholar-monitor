@@ -1,7 +1,73 @@
 {
- "generated_at": "2026-12-16 18:39",
+ "generated_at": "2026-12-17 10:23",
  "window_days": 365,
  "items": [
+  {
+   "uid": "tweet:2133323209395376240",
+   "source": "tweet",
+   "title": "\"Ireland has proposed excluding auto parts made in Japan and South Korea from preferential treatment in pending European Union legislation c",
+   "authors": "@ChadBown",
+   "venue": "X (Twitter)",
+   "url": "https://x.com/ChadBown/status/2133323209395376240",
+   "date": "2026-12-16",
+   "abstract": "\"Ireland has proposed excluding auto parts made in Japan and South Korea from preferential treatment in pending European Union legislation covering subsidies for electric vehicles and other products, according to a draft obtained by Nikkei.\"\n\nhttps://t.co/AmguuoiRPF",
+   "summary_zh": "据《日经》（Nikkei）获得的一份草案，爱尔兰已提议，在欧盟（European Union）涵盖电动汽车及其他产品补贴的待定立法中，将日本和韩国制造的汽车零部件排除在优惠待遇之外。",
+   "title_zh": "",
+   "abstract_zh": "",
+   "tags": [
+    "贸易政策",
+    "产业政策"
+   ],
+   "extra": {
+    "handle": "ChadBown",
+    "name": "Chad P. Bown",
+    "is_retweet": false,
+    "is_reply": false,
+    "likes": 2,
+    "retweets": 0,
+    "views": 465,
+    "created_at": "2026-12-16T22:07:43+00:00",
+    "media": [],
+    "links": [
+     {
+      "tco": "https://t.co/AmguuoiRPF",
+      "url": "https://asia.nikkei.com/business/automobiles/eu-weighs-excluding-japan-south-korea-auto-parts-from-ev-incentives",
+      "title": "EU weighs excluding Japan, South Korea auto parts from EV incentives",
+      "domain": "Nikkei Asia",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F3%2F6%2F0%2F3%2F13623063-1-eng-GB%2F2aed22746f83-photo_SXM2026121600015835.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630"
+     }
+    ],
+    "scholar_name": "Chad Bown"
+   }
+  },
+  {
+   "uid": "tweet:2133281342242885796",
+   "source": "tweet",
+   "title": "RT @D_A_Irwin: Some news: After 29 wonderful years at Dartmouth, I've joined Stanford University's Hoover Institution as a senior fellow wh…",
+   "authors": "@ChadBown",
+   "venue": "X (Twitter)",
+   "url": "https://x.com/ChadBown/status/2133281342242885796",
+   "date": "2026-12-16",
+   "abstract": "RT @D_A_Irwin: Some news: After 29 wonderful years at Dartmouth, I've joined Stanford University's Hoover Institution as a senior fellow wh…",
+   "summary_zh": "转发 @D_A_Irwin：有个消息：在达特茅斯学院（Dartmouth）度过了美好的29年之后，我已加入斯坦福大学胡佛研究所（Hoover Institution）担任高级研究员 wh…",
+   "title_zh": "",
+   "abstract_zh": "",
+   "tags": [
+    "其他"
+   ],
+   "extra": {
+    "handle": "ChadBown",
+    "name": "Chad P. Bown",
+    "is_retweet": true,
+    "is_reply": false,
+    "likes": 0,
+    "retweets": 41,
+    "views": 47,
+    "created_at": "2026-12-16T19:21:21+00:00",
+    "media": [],
+    "scholar_name": "Chad Bown"
+   }
+  },
   {
    "uid": "tweet:2132893371161014471",
    "source": "tweet",
@@ -7119,29 +7185,6 @@
     "work_type": "article",
     "doi": "10.1016/j.jinteco.2025.104204"
    }
-  },
-  {
-   "uid": "oa:W4417350931",
-   "source": "scholar",
-   "title": "New Industrial Policy",
-   "authors": "Ahmad Lashkaripour, Po-Shyan Wu",
-   "venue": "Oxford Research Encyclopedia of Economics and Finance",
-   "url": "https://doi.org/10.1093/acrefore/9780190625979.013.1014",
-   "date": "2025-12-16",
-   "abstract": "Abstract Once dismissed as a relic of mercantilist economic thinking, industrial policy has made a notable comeback. The return of industrial policy is propelled by rising geopolitical tensions, escalating environmental crises, and growing doubts about the efficiency of unregulated markets. Proponents of industrial policy argue that government interventions can address market failures due to scale economies, market power, and environmental externalities. This resurgence, however, warrants critical examination. The conventional argument against industrial policy is grounded in the First Welfare Theorem, which asserts that in a neoclassical setting, marked by perfect competition, no externalities, and frictionless markets, market forces alone would yield efficient outcomes. In practice, however, the economy deviates markedly from this theoretical benchmark. Various frictions and externalities prevent real-world economies from operating on the production possibility frontier, thereby providing an economic rationale for industrial policy interventions. Nonetheless, the effectiveness of government efforts to correct these market failures remains a subject of ongoing debate. This is an opportune moment to pause and critically reevaluate industrial policy using a framework that captures the realities of modern economies. Today’s economies are internationally integrated and operate within complex and expansive supply chains. And industrial policies are no longer limited to domestic issues but also target international issues and global market failures, such as climate change. Policymakers must navigate a delicate balance between domestic welfare gains and unintended global consequences, even when policy measures are designed primarily to correct failures within the domestic economy. The theoretical framework provides a foundation for critically examining recent empirical evidence on the outcomes of industrial policy, such as South Korea’s Heavy and Chemical Industry (HCI) drive and the varied interventions pursued by China. A newer strand of research employs forward-looking, model-based methods. Structural models, grounded in empirically estimated parameters, can be used to forecast the potential gains from optimal or constrained-optimal policies. Overall, the existing literature presents a nuanced evaluation of industrial policy. Historical episodes like South Korea’s HCI drive are often cited as examples of success, with the balance of evidence providing some support for this view. However, when unintended consequences are fully accounted for, the overall effectiveness of such policies becomes more ambiguous. Moreover, today’s heightened global economic integration introduces new complexities for implementing industrial policy. In an era of heightened trade integration, it is increasingly uncertain whether unilateral policy actions can replicate the outcomes achieved in the past. Recent studies underscore the growing importance of coordinated efforts, at least at the regional level—a view reverberated by the ‘Draghi report’ on EU competitiveness, commissioned by the President of the European Commission and released by Mario Draghi in 2024.",
-   "summary_zh": "综述产业政策回归的动因、理论框架与实证证据，强调国际一体化与供应链下政策效果及协调的重要性。",
-   "title_zh": "新产业政策",
-   "abstract_zh": "摘要 产业政策曾被视为重商主义经济思想的遗物而遭摒弃，如今却显著回归。产业政策的回归受到地缘政治紧张加剧、环境危机升级以及对不受监管市场效率日益增长的怀疑的推动。产业政策的支持者认为，政府干预可以解决由规模经济、市场势力和环境外部性导致的市场失灵。然而，这一复兴值得批判性审视。反对产业政策的传统论点以第一福利定理为依据，该定理断言，在完全竞争、无外部性和无摩擦市场为特征的新古典环境中，仅靠市场力量就能产生有效率的结果。然而在实践中，经济显著偏离这一理论基准。各种摩擦和外部性使现实世界经济无法在生产可能性边界上运行，从而为产业政策干预提供了经济学依据。尽管如此，政府纠正这些市场失灵的努力是否有效，仍是持续争论的主题。现在正是停下来，使用一个能够反映现代经济体现实的框架来批判性重新评估产业政策的适当时机。当今经济体在国际上相互融合，并在复杂而广泛的供应链中运行。而且，产业政策不再局限于国内问题，还以国际问题和全球市场失灵为目标，例如气候变化。政策制定者必须在国内福利收益与意外的全球后果之间把握微妙的平衡，即使政策措施主要旨在纠正国内经济中的失灵。该理论框架为批判性审视关于产业政策结果的最新经验证据提供了基础，例如韩国的重化工业（HCI）推动以及中国所采取的各种干预措施。较新的研究脉络采用前瞻性的、基于模型的方法。以经验估计参数为基础的结构模型可用于预测最优或约束最优政策的潜在收益。总体而言，现有文献对产业政策作出了细致入微的评估。像韩国重化工业（HCI）推进计划这样的历史事件常被引用为成功范例，而证据的总体权衡为该观点提供了一定支持。然而，当充分计入非预期后果时，此类政策的总体有效性就变得更加模糊。此外，当今更高程度的全球经济一体化给产业政策的实施带来了新的复杂性。在贸易一体化加剧的时代，单边政策行动能否复制过去取得的成果日益不确定。近期研究强调协调努力日益重要，至少在区域层面如此——这一观点得到关于欧盟竞争力的“德拉吉报告”的呼应；该报告由欧盟委员会主席委托，并由马里奥·德拉吉于2024年发布。",
-   "tags": [
-    "产业政策",
-    "贸易政策",
-    "供应链"
-   ],
-   "extra": {
-    "scholar_name": "Ahmad Lashkaripour",
-    "work_type": "reference-entry",
-    "doi": "10.1093/acrefore/9780190625979.013.1014"
-   }
   }
  ],
  "themes": [
@@ -7512,7 +7555,7 @@
    "homepage": "",
    "openalex": "A5013651639",
    "s2": "46221253",
-   "items": 67
+   "items": 69
   },
   {
    "name": "Douglas Irwin",
@@ -7688,7 +7731,7 @@
    "homepage": "https://economics.indiana.edu/about/faculty/lashkaripour-ahmad.html",
    "openalex": "A5074283348",
    "s2": "119096870",
-   "items": 3
+   "items": 2
   },
   {
    "name": "Ina Simonovska",
