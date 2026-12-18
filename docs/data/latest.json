@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17 10:23",
+ "generated_at": "2026-12-18 09:44",
  "window_days": 365,
  "items": [
   {
@@ -95,6 +95,29 @@
     "created_at": "2026-12-15T17:39:41+00:00",
     "media": [],
     "scholar_name": "Chad Bown"
+   }
+  },
+  {
+   "uid": "oa:W7252630764",
+   "source": "scholar",
+   "title": "High-Skill Immigration, Offshore R&D, and Firm Dynamics",
+   "authors": "Jingting Fan, Eunhee Lee, Valérie Smeets",
+   "venue": "The Review of Economic Studies",
+   "url": "https://doi.org/10.1093/restud/rdag138",
+   "date": "2026-12-15",
+   "abstract": "We study firms’ decision to use foreign R&D inputs—immigrant researchers and imported R&D services—and their impact on firm performance and aggregate productivity. Using Danish administrative data, we document that firms employing immigrant researchers are substantially more likely to source R&D services from abroad, and that both foreign inputs enhance R&D efficiency and firm performance. We develop and estimate a model of firm dynamics that rationalizes these patterns and highlights two complementarities. First, immigrant researchers lower the cost of sourcing R&D services from abroad, making the two foreign inputs complementary. Second, because foreign inputs raise the return to R&D, access to them increases firms’ incentives to engage in R&D, generating complementarity with domestic research at the extensive margin. Counterfactual experiments show that restricting access to foreign R&D inputs substantially reduces R&D participation, lowers aggregate productivity, and weakens the productivity effects of R&D subsidies.",
+   "summary_zh": "研究企业使用移民研究员和进口研发服务等外国研发投入的决策及其对企业绩效与总生产率的影响。",
+   "title_zh": "高技能移民、离岸研发与企业动态",
+   "abstract_zh": "我们研究企业使用外国研发投入——移民研究人员和进口研发服务——的决策，及其对企业绩效和总生产率的影响。利用丹麦行政数据，我们记录到雇用移民研究人员的公司从国外采购研发服务的可能性显著更高，且这两种外国投入均能提升研发效率和企业绩效。我们构建并估计一个企业动态模型，以解释这些模式并突出两种互补性。第一，移民研究人员降低了从国外采购研发服务的成本，使这两种外国投入形成互补。第二，由于外国投入提高了研发回报，获得这些投入会增强企业从事研发的激励，从而在广延边际上与国内研究形成互补。反事实实验表明，限制外国研发投入的获取会大幅降低研发参与率、降低总生产率，并削弱研发补贴的生产率效应。",
+   "tags": [
+    "全球价值链",
+    "企业异质性",
+    "劳动力市场"
+   ],
+   "extra": {
+    "scholar_name": "樊静婷",
+    "work_type": "article",
+    "doi": "10.1093/restud/rdag138"
    }
   },
   {
@@ -7201,8 +7224,20 @@
    "n": 5
   },
   {
+   "tag": "全球价值链",
+   "n": 4
+  },
+  {
    "tag": "出口管制",
    "n": 4
+  },
+  {
+   "tag": "企业异质性",
+   "n": 3
+  },
+  {
+   "tag": "劳动力市场",
+   "n": 3
   },
   {
    "tag": "方法论",
@@ -7213,19 +7248,7 @@
    "n": 3
   },
   {
-   "tag": "全球价值链",
-   "n": 3
-  },
-  {
-   "tag": "企业异质性",
-   "n": 2
-  },
-  {
    "tag": "关税",
-   "n": 2
-  },
-  {
-   "tag": "劳动力市场",
    "n": 2
   },
   {
@@ -8259,7 +8282,7 @@
    "homepage": "https://english.ckgsb.edu.cn/faculty/fan-jingting/",
    "openalex": "A5011226878",
    "s2": "144120557",
-   "items": 1
+   "items": 2
   },
   {
    "name": "梅源",
