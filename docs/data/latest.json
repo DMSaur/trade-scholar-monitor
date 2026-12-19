@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 09:44",
+ "generated_at": "2026-12-19 09:33",
  "window_days": 365,
  "items": [
   {
@@ -118,6 +118,29 @@
     "scholar_name": "樊静婷",
     "work_type": "article",
     "doi": "10.1093/restud/rdag138"
+   }
+  },
+  {
+   "uid": "oa:W7250718403",
+   "source": "scholar",
+   "title": "Trading around geopolitics",
+   "authors": "Giancarlo Corsetti, Banu Demir, Beata Smarzynska Javorcik",
+   "venue": "Journal of International Economics",
+   "url": "https://doi.org/10.1016/j.jinteco.2026.104362",
+   "date": "2026-12-12",
+   "abstract": "Geopolitical fragmentation triggers complex dynamics in international trade. This paper examines the effects of sanctions through a stylized model and the empirical analysis of Türkiye’s exports to Russia following Russia’s invasion of Ukraine in 2022. While sanctions prompted many exporters to exit the Russian market, firms willing to fill the gap faced reputational risks, higher nonpayment risk, and elevated costs of trading in international currencies. We show that Turkish firms sharply raised their exports of both sanctioned and non-sanctioned goods to Russia, charging higher prices, while also shifting toward cash-in-advance transactions and invoicing in Turkish liras instead of dollars. In contrast, Turkish affiliates of Western multinationals responded less, if at all, suggesting a desire to avoid secondary sanctions and reputational costs. For these firms, a back-of-the-envelope calculation points to aggregate annualized forgone revenues of $230 million, with a reputational-risk effect equivalent to tariffs of up to 33%.",
+   "summary_zh": "本文通过模型与土耳其对俄出口实证，研究制裁下企业贸易调整、定价与结算变化及跨国公司反应。",
+   "title_zh": "围绕地缘政治开展贸易",
+   "abstract_zh": "地缘政治分裂引发了国际贸易中复杂的动态变化。本文通过一个程式化模型以及对2022年俄罗斯入侵乌克兰后土耳其对俄罗斯出口的实证分析，考察制裁的影响。尽管制裁促使许多出口商退出俄罗斯市场，但愿意填补空缺的企业面临声誉风险、更高的拒付风险以及以国际货币进行贸易的成本上升。我们表明，土耳其企业大幅增加了对俄罗斯的受制裁商品和非受制裁商品的出口，并收取更高价格，同时转向预付现金交易并以土耳其里拉而非美元计价。相比之下，西方跨国公司的土耳其关联公司反应较小，甚至没有反应，表明它们希望避免次级制裁和声誉成本。对于这些企业，一项粗略估算显示，年化放弃收入总额为2.3亿美元，声誉风险效应相当于最高达33%的关税。",
+   "tags": [
+    "制裁",
+    "贸易政策",
+    "企业异质性"
+   ],
+   "extra": {
+    "scholar_name": "Beata Javorcik",
+    "work_type": "article",
+    "doi": "10.1016/j.jinteco.2026.104362"
    }
   },
   {
@@ -7185,35 +7208,12 @@
     "work_type": "preprint",
     "doi": "10.48550/arxiv.2512.18893"
    }
-  },
-  {
-   "uid": "oa:W4417450444",
-   "source": "scholar",
-   "title": "Playing with blocs: Quantifying decoupling",
-   "authors": "Barthélémy Bonadio, Zhen Huo, Elliot Kang, Andrei A. Levchenko, Nitya Pandalai-Nayar, Hiroshi Toma",
-   "venue": "Journal of International Economics",
-   "url": "https://doi.org/10.1016/j.jinteco.2025.104204",
-   "date": "2025-12-18",
-   "abstract": "We adopt a data-driven approach to measure trade decoupling over 2015-2023. Countries are classified into three groups according to changes in their data-inferred trade costs with the US and China: those shifting toward the US bloc, those shifting toward the China bloc, and those with no change in alignment. We document that while cross-bloc trade costs rose, they were accompanied by falling within-bloc trade costs, with average trade costs falling marginally in line with global trade resilience. We use a quantitative model to compute the real income effects of this reconfiguration of trade costs. Model simulations suggest that real income in the median country in the world, and the median country within each bloc, rose by 0.4-0.6%. Finally, we find a modest amount of bloc misalignment: the median country would be better off switching blocs. These results suggest that trade decoupling may not follow trade-driven economic interests.",
-   "summary_zh": "用2015—2023年数据推断贸易成本划分中美集团，量化脱钩的收入效应，发现集团内成本下降、收入略升且存在错配。",
-   "title_zh": "与集团共舞：量化脱钩",
-   "abstract_zh": "我们采用数据驱动的方法衡量2015-2023年期间的贸易脱钩。根据数据推断出的与美国和中国的贸易成本变化，将国家分为三组：向美国阵营转移的国家、向中国阵营转移的国家，以及阵营归属未发生变化的国家。我们记录到，虽然跨阵营贸易成本上升，但伴随而来的是阵营内贸易成本下降，平均贸易成本小幅下降，这与全球贸易韧性相一致。我们使用一个定量模型计算这种贸易成本重构的实际收入效应。模型模拟表明，世界的中位数国家以及每个阵营内的中位数国家的实际收入上升了0.4-0.6%。最后，我们发现存在适度的阵营错配：中位数国家如果转换阵营会变得更好。这些结果表明，贸易脱钩可能并不遵循贸易驱动的经济利益。",
-   "tags": [
-    "贸易政策",
-    "全球价值链",
-    "供应链"
-   ],
-   "extra": {
-    "scholar_name": "Andrei Levchenko",
-    "work_type": "article",
-    "doi": "10.1016/j.jinteco.2025.104204"
-   }
   }
  ],
  "themes": [
   {
    "tag": "贸易政策",
-   "n": 9
+   "n": 10
   },
   {
    "tag": "供应链",
@@ -7228,12 +7228,12 @@
    "n": 4
   },
   {
-   "tag": "出口管制",
+   "tag": "企业异质性",
    "n": 4
   },
   {
-   "tag": "企业异质性",
-   "n": 3
+   "tag": "出口管制",
+   "n": 4
   },
   {
    "tag": "劳动力市场",
@@ -7252,11 +7252,11 @@
    "n": 2
   },
   {
-   "tag": "汇率",
+   "tag": "制裁",
    "n": 1
   },
   {
-   "tag": "贸易战",
+   "tag": "汇率",
    "n": 1
   }
  ],
@@ -7633,7 +7633,7 @@
    "homepage": "https://sites.google.com/site/alevchenko00/",
    "openalex": "A5011585023",
    "s2": "2411630865",
-   "items": 1
+   "items": 0
   },
   {
    "name": "Andres Rodriguez-Clare",
@@ -8414,7 +8414,7 @@
    "homepage": "https://economics.web.ox.ac.uk/people/beata-javorcik",
    "openalex": "A5076368323",
    "s2": "66785330",
-   "items": 7
+   "items": 8
   },
   {
    "name": "Holger Breinlich",
@@ -8473,6 +8473,19 @@
   }
  ],
  "events": [
+  {
+   "conf_id": "n1440753",
+   "title": "International Trade and Investment Program Meeting, Fall 2027",
+   "type_name": "Program Meeting",
+   "start_date": "2027-11-19",
+   "end_date": "",
+   "display_date": "November 19-20, 2027",
+   "location": "SIEPR, Stanford University, Koret-Taube Conference Center, 366 Galvez Street, Stanford, CA",
+   "organizers": "Stephen J. Redding",
+   "url": "https://www.nber.org/conferences/international-trade-and-investment-program-meeting-fall-2027",
+   "agenda": "empty",
+   "papers": []
+  },
   {
    "conf_id": "n1181434",
    "title": "International Trade and Investment Program Meeting, Spring 2027",
