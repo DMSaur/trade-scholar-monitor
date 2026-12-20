@@ -1,7 +1,30 @@
 {
- "generated_at": "2026-12-19 09:33",
+ "generated_at": "2026-12-20 09:33",
  "window_days": 365,
  "items": [
+  {
+   "uid": "oa:W7252897917",
+   "source": "scholar",
+   "title": "Strategic Vulnerability and Optimal Tariffs: Theory and Evidence on De-risking",
+   "authors": "Ahmad Lashkaripour, Ina Simonovska",
+   "venue": "CESifo",
+   "url": "https://doi.org/10.65864/xbjfdouah3",
+   "date": "2026-12-17",
+   "abstract": "We develop a theory of optimal tariffs based on strategic risk, defined as the risk that a foreign supplier restricts exports in response to the importer’s dependence on it. Our framework rationalizes tariffs as a policy instrument for reducing excessive dependence on a single, potentially adversarial foreign supplier. Private import-sourcing decisions fail to internalize that an adversarial country’s export policy responds to aggregate import dependence. This generates a strategic-dependence externality: individual firms’ sourcing decisions collectively determine aggregate import dependence and exposure to policy-driven supply disruptions, such as export restrictions, imposing costs on other firms. We show that the optimal tariff comprises two components: a standard terms-of-trade term that is uniform across sectors, and a strategic-risk component that targets sectors with high aggregate import dependence. Calibrating the model to the U.S. and EU economies, we find that the strategic-risk component creates substantial cross-industry tariff variation. This variation explains the structure of the 2018 U.S. tariffs on China, which are difficult to explain using terms-of-trade considerations alone.",
+   "summary_zh": "基于战略风险构建最优关税理论，校准美欧并解释美国2018年对华关税结构。",
+   "title_zh": "战略脆弱性与最优关税：去风险化的理论与证据",
+   "abstract_zh": "我们构建了一种基于战略风险的最优关税理论，战略风险定义为外国供应商因进口国对其依赖而限制出口的风险。我们的框架将关税合理化为一种政策工具，用于减少对单一、可能具有对抗性的外国供应商的过度依赖。私营企业的进口采购决策未能内部化这样一个事实：对抗性国家的出口政策会对总体进口依赖作出反应。这产生了战略依赖外部性：个体企业的采购决策共同决定总体进口依赖及面对政策驱动型供应中断（如出口限制）的暴露程度，从而对其他企业造成成本。我们表明，最优关税由两个部分组成：一个在各行业间统一的标准贸易条件项，以及一个针对总体进口依赖程度较高行业的战略风险项。将该模型校准至美国和欧盟经济体，我们发现战略风险项造成了显著的跨行业关税差异。这种差异解释了2018年美国对华关税的结构，而仅用贸易条件考量难以解释这一结构。",
+   "tags": [
+    "关税",
+    "供应链",
+    "贸易政策"
+   ],
+   "extra": {
+    "scholar_name": "Ahmad Lashkaripour",
+    "work_type": "report",
+    "doi": "10.65864/xbjfdouah3"
+   }
+  },
   {
    "uid": "tweet:2133323209395376240",
    "source": "tweet",
@@ -7213,11 +7236,11 @@
  "themes": [
   {
    "tag": "贸易政策",
-   "n": 10
+   "n": 11
   },
   {
    "tag": "供应链",
-   "n": 6
+   "n": 7
   },
   {
    "tag": "产业政策",
@@ -7236,6 +7259,10 @@
    "n": 4
   },
   {
+   "tag": "关税",
+   "n": 3
+  },
+  {
    "tag": "劳动力市场",
    "n": 3
   },
@@ -7246,10 +7273,6 @@
   {
    "tag": "贸易弹性",
    "n": 3
-  },
-  {
-   "tag": "关税",
-   "n": 2
   },
   {
    "tag": "制裁",
@@ -7754,7 +7777,7 @@
    "homepage": "https://economics.indiana.edu/about/faculty/lashkaripour-ahmad.html",
    "openalex": "A5074283348",
    "s2": "119096870",
-   "items": 2
+   "items": 3
   },
   {
    "name": "Ina Simonovska",
