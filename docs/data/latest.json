@@ -1,7 +1,68 @@
 {
- "generated_at": "2026-12-21 09:33",
+ "generated_at": "2026-12-22 09:33",
  "window_days": 365,
  "items": [
+  {
+   "uid": "tweet:2135032189687406805",
+   "source": "tweet",
+   "title": "Thanks to Brian Easton for this thoughtful review of HTWATW.  https://t.co/WdsADylXQG",
+   "authors": "@ChadBown",
+   "venue": "X (Twitter)",
+   "url": "https://x.com/ChadBown/status/2135032189687406805",
+   "date": "2026-12-21",
+   "abstract": "Thanks to Brian Easton for this thoughtful review of HTWATW.\n\nhttps://t.co/WdsADylXQG",
+   "summary_zh": "感谢 Brian Easton 对 HTWATW 所作的这篇用心的评论。",
+   "title_zh": "",
+   "abstract_zh": "",
+   "tags": [
+    "贸易政策",
+    "贸易战"
+   ],
+   "extra": {
+    "handle": "ChadBown",
+    "name": "Chad P. Bown",
+    "is_retweet": false,
+    "is_reply": false,
+    "likes": 3,
+    "retweets": 0,
+    "views": 641,
+    "created_at": "2026-12-21T15:18:35+00:00",
+    "media": [],
+    "links": [
+     {
+      "tco": "https://t.co/WdsADylXQG",
+      "url": "https://www.interest.co.nz/economy/141594/brian-easton-sees-more-integrated-approach-required-future-trade-relationships-where",
+      "title": "How to Win a Trade War: A friendly guide to an unfriendly world",
+      "domain": "interest.co.nz",
+      "image": "https://www.interest.co.nz/sites/default/files/2026-12/how-to-win-a-trade-war.jpg"
+     }
+    ],
+    "scholar_name": "Chad Bown"
+   }
+  },
+  {
+   "uid": "oa:W7253356150",
+   "source": "scholar",
+   "title": "Profits, Scale Economies, and the Gains from Trade and Industrial Policy: Post-Publication Note",
+   "authors": "Ahmad Lashkaripour, Volodymyr Lugovskyy",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.25441570",
+   "date": "2026-12-20",
+   "abstract": "Post-publication note to Lashkaripour and Lugovskyy (2023), American Economic Review 113 (10): 2759–2808.",
+   "summary_zh": "该文是对利润、规模经济及贸易与产业政策收益原研究的发表后说明，澄清或修正相关内容。",
+   "title_zh": "利润、规模经济以及贸易与产业政策的收益：发表后说明",
+   "abstract_zh": "对 Lashkaripour 和 Lugovskyy（2023）发表于《American Economic Review》113(10): 2759–2808 的论文的发表后说明。",
+   "tags": [
+    "贸易政策",
+    "产业政策",
+    "方法论"
+   ],
+   "extra": {
+    "scholar_name": "Ahmad Lashkaripour",
+    "work_type": "article",
+    "doi": "10.5281/zenodo.25441570"
+   }
+  },
   {
    "uid": "oa:W7252897917",
    "source": "scholar",
@@ -7209,46 +7270,28 @@
     "work_type": "article",
     "doi": "10.1162/rest_a_01396"
    }
-  },
-  {
-   "uid": "oa:W7117133024",
-   "source": "scholar",
-   "title": "Transitivity in International Trade: Evidence from Colombia-U.S. Firm Relationships",
-   "authors": "Alejandra Martinez, Dennis Novy, Carlo Perroni",
-   "venue": "arXiv (Cornell University)",
-   "url": "https://doi.org/10.48550/arxiv.2512.18893",
-   "date": "2025-12-21",
-   "abstract": "A large literature has documented transitivity as a key feature of social networks: individuals are more likely connected with each other if they share common connections with other individuals. We take this idea to trading relationships between firms: firms are more likely to trade with each other if they share common trading partners. Transitivity leads to a clustered pattern of relationship formation and break-up. It is therefore important for understanding how firms meet and how shocks propagate through firm networks. We describe a method for detecting and quantifying transitivity in firm-to-firm transactions, based on systematic deviations from conditional independence across firm-to-firm relationships. We apply the method to Colombia-U.S. exporter-importer data and show in counterfactuals that transitivity is a significant and economically meaningful factor in how firm networks adjust to cost shocks.",
-   "summary_zh": "研究企业间贸易关系的传递性，提出基于条件独立偏离的检测方法，并发现其对哥美企业网络应对成本冲击具有显著影响。",
-   "title_zh": "国际贸易中的传递性：来自哥伦比亚—美国企业关系的证据",
-   "abstract_zh": "大量文献已将传递性记录为社会网络的一个关键特征：如果个体与其他个体拥有共同联系，那么个体彼此相连的可能性更高。我们将这一思想引入企业间的贸易关系：如果企业拥有共同的贸易伙伴，那么企业彼此进行贸易的可能性更高。传递性导致关系形成和断裂呈现集聚模式。因此，它对于理解企业如何相遇以及冲击如何通过企业网络传播十分重要。我们描述了一种检测和量化企业间交易中传递性的方法，该方法基于企业间关系中相对于条件独立性的系统性偏离。我们将该方法应用于哥伦比亚—美国出口商—进口商数据，并在反事实分析中表明，传递性是企业网络对成本冲击作出调整时一个显著且具有经济意义的因素。",
-   "tags": [
-    "供应链",
-    "方法论"
-   ],
-   "extra": {
-    "scholar_name": "Dennis Novy",
-    "work_type": "preprint",
-    "doi": "10.48550/arxiv.2512.18893"
-   }
   }
  ],
  "themes": [
   {
    "tag": "贸易政策",
-   "n": 6
+   "n": 7
+  },
+  {
+   "tag": "产业政策",
+   "n": 5
   },
   {
    "tag": "供应链",
    "n": 5
   },
   {
-   "tag": "产业政策",
-   "n": 4
-  },
-  {
    "tag": "企业异质性",
    "n": 3
+  },
+  {
+   "tag": "方法论",
+   "n": 2
   },
   {
    "tag": "出口管制",
@@ -7272,10 +7315,6 @@
   },
   {
    "tag": "汇率",
-   "n": 1
-  },
-  {
-   "tag": "方法论",
    "n": 1
   },
   {
@@ -7601,7 +7640,7 @@
    "homepage": "",
    "openalex": "A5013651639",
    "s2": "46221253",
-   "items": 69
+   "items": 70
   },
   {
    "name": "Douglas Irwin",
@@ -7777,7 +7816,7 @@
    "homepage": "https://economics.indiana.edu/about/faculty/lashkaripour-ahmad.html",
    "openalex": "A5074283348",
    "s2": "119096870",
-   "items": 3
+   "items": 4
   },
   {
    "name": "Ina Simonovska",
@@ -8063,7 +8102,7 @@
    "homepage": "https://www.gov.uk/government/people/dennis-novy",
    "openalex": "A5007426507",
    "s2": "119209717",
-   "items": 8
+   "items": 7
   },
   {
    "name": "Meredith Crowley",
