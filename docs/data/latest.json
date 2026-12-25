@@ -1,7 +1,30 @@
 {
- "generated_at": "2026-12-24 09:33",
+ "generated_at": "2026-12-25 09:33",
  "window_days": 365,
  "items": [
+  {
+   "uid": "oa:W7254203882",
+   "source": "top5",
+   "title": "How Tariffs Affect Trade Deficits",
+   "authors": "Iván Werning, Arnaud Costinot",
+   "venue": "The Quarterly Journal of Economics",
+   "url": "https://doi.org/10.1093/qje/qjag065",
+   "date": "2026-12-23",
+   "abstract": "We study the positive (not normative) effect of a permanent import tariff on trade deficits. We consider a two-period trade model with general preferences and technology. We first develop an aggregation result showing one can work with induced preferences over aggregate imports and exports. Our main results provide conditions under which tariffs are neutral as well as conditions under which they reduce deficits. A central theme is that the slope of the static Engel path for aggregate imports and exports is a key determinant of this dynamic question.",
+   "summary_zh": "构建两期一般均衡贸易模型，研究永久进口关税对贸易赤字的实际效应，发现静态恩格尔路径斜率决定赤字变化。",
+   "title_zh": "关税如何影响贸易赤字",
+   "abstract_zh": "我们研究永久性进口关税对贸易赤字的实际（而非规范性）影响。我们考虑一个具有一般偏好和技术的两期贸易模型。我们首先提出一个加总结果，表明可以使用关于总进口和总出口的诱导偏好进行分析。我们的主要结果给出了关税中性的条件以及关税减少赤字的条件。一个核心主题是，总进口和总出口的静态恩格尔路径斜率是这一动态问题的关键决定因素。",
+   "tags": [
+    "关税",
+    "贸易政策",
+    "贸易弹性"
+   ],
+   "extra": {
+    "journal_short": "QJE",
+    "keyword_hit": "trade deficit",
+    "doi": "10.1093/qje/qjag065"
+   }
+  },
   {
    "uid": "tweet:2135032189687406805",
    "source": "tweet",
@@ -61,6 +84,29 @@
     "scholar_name": "Ahmad Lashkaripour",
     "work_type": "article",
     "doi": "10.5281/zenodo.25441570"
+   }
+  },
+  {
+   "uid": "oa:W7254143675",
+   "source": "scholar",
+   "title": "Firm Sourcing After a Border Closure: Evidence from Rwanda-Uganda",
+   "authors": "Andrew B. Bernard, Arnaud Dyèvre, John Spray",
+   "venue": "CESifo",
+   "url": "https://doi.org/10.65864/971sfm00as",
+   "date": "2026-12-19",
+   "abstract": "The 2019-2022 Rwanda-Uganda border closure cut off a major sourcing origin for Rwandan importers. Using linked customs and VAT records, we find surviving exposed Rwandan firms show fast substitution toward Tanzania. For a fully exposed firm, one that sourced all its 2013-15 imports from Uganda, the probability of importing from Tanzania almost doubles. Almost half of the firms importing from Tanzania after the border closure had no recorded Tanzanian imports in 2016-18. Product-level records show the limits of this adjustment. Only one disrupted firm-product pair in ten is re-sourced within a year, so import baskets are reallocated rather than restored. There is a large increase in firm exit following the closure, the exit hazard for a fully exposed firm rises more than 50%.",
+   "summary_zh": "利用海关增值税记录研究卢旺达-乌干达边境关闭，发现企业快速转向坦桑尼亚但重采购有限、退出增加。",
+   "title_zh": "边境关闭后的企业采购：来自卢旺达-乌干达的证据",
+   "abstract_zh": "2019-2022年卢旺达-乌干达边境关闭切断了卢旺达进口商的一个主要采购来源。利用关联的海关和增值税记录，我们发现存续的受暴露卢旺达企业迅速转向坦桑尼亚替代。对于完全暴露的企业——即2013-15年全部进口均来自乌干达的企业——从坦桑尼亚进口的概率几乎翻倍。边境关闭后从坦桑尼亚进口的企业中，近一半在2016-18年没有记录的坦桑尼亚进口。产品层面记录显示这种调整的局限。受扰乱的企业-产品配对中，只有十分之一在一年内重新采购，因此进口篮子是被重新配置而非恢复。关闭后企业退出大幅增加，完全暴露企业的退出风险上升超过50%。",
+   "tags": [
+    "供应链",
+    "贸易政策",
+    "企业异质性"
+   ],
+   "extra": {
+    "scholar_name": "Andrew Bernard",
+    "work_type": "report",
+    "doi": "10.65864/971sfm00as"
    }
   },
   {
@@ -7275,31 +7321,31 @@
  "themes": [
   {
    "tag": "贸易政策",
-   "n": 7
-  },
-  {
-   "tag": "产业政策",
-   "n": 5
+   "n": 9
   },
   {
    "tag": "供应链",
    "n": 5
   },
   {
+   "tag": "产业政策",
+   "n": 4
+  },
+  {
    "tag": "企业异质性",
-   "n": 3
+   "n": 4
+  },
+  {
+   "tag": "关税",
+   "n": 2
+  },
+  {
+   "tag": "贸易弹性",
+   "n": 2
   },
   {
    "tag": "方法论",
    "n": 2
-  },
-  {
-   "tag": "出口管制",
-   "n": 2
-  },
-  {
-   "tag": "关税",
-   "n": 1
   },
   {
    "tag": "全球价值链",
@@ -7673,7 +7719,7 @@
    "homepage": "",
    "openalex": "A5034238250",
    "s2": "2247847567",
-   "items": 2
+   "items": 3
   },
   {
    "name": "Esteban Rossi-Hansberg",
