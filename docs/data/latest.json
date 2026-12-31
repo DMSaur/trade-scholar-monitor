@@ -1,7 +1,29 @@
 {
- "generated_at": "2026-12-30 09:33",
+ "generated_at": "2026-12-31 09:33",
  "window_days": 365,
  "items": [
+  {
+   "uid": "oa:W7255043265",
+   "source": "scholar",
+   "title": "General Equilibrium Effects in Space: Theory and Measurement",
+   "authors": "Rodrigo Adão, Costas Arkolakis, Federico Esposito",
+   "venue": "American Economic Journal: Macroeconomics",
+   "url": "https://doi.org/10.1257/mac.20230031",
+   "date": "2026-12-29",
+   "abstract": "We study the general equilibrium impact of the China shock on US regions. Extending Autor, Dorn, and Hanson (2013), we show that spatial linkages amplify the shock’s negative effects on employment and wages, implying differential effects substantially larger than those predicted by existing quantitative models. We develop a shift-share strategy based on the reduced-form representation of spatial models. Regional responses depend on both direct local exposure and indirect exposure through nearby regions. We find that employment losses from the China shock were amplified by strong agglomeration forces, high (low) employment sensitivity to wages (prices), and strong trade linkages. (JEL F14, F16, P33, R11, R12, R23)",
+   "summary_zh": "研究中国冲击对美国地区就业与工资的一般均衡影响，以空间移位份额法发现空间关联和集聚放大负面效应。",
+   "title_zh": "空间中的一般均衡效应：理论与测度",
+   "abstract_zh": "我们研究中国冲击对美国各地区的一般均衡影响。扩展Autor、Dorn和Hanson（2013），我们表明空间联系会放大该冲击对就业和工资的负面影响，这意味着差异化影响显著大于现有定量模型所预测的水平。我们基于空间模型的简化式表示提出一种移位份额策略。地区反应既取决于直接的本地暴露，也取决于通过邻近地区产生的间接暴露。我们发现，中国冲击造成的就业损失因强集聚力、就业对工资的高敏感性（对价格的低敏感性）以及强贸易联系而被放大。（JEL F14、F16、P33、R11、R12、R23）",
+   "tags": [
+    "劳动力市场",
+    "方法论"
+   ],
+   "extra": {
+    "scholar_name": "Costas Arkolakis",
+    "work_type": "article",
+    "doi": "10.1257/mac.20230031"
+   }
+  },
   {
    "uid": "oa:W7254203882",
    "source": "top5",
@@ -7336,11 +7358,15 @@
    "n": 4
   },
   {
-   "tag": "关税",
+   "tag": "方法论",
+   "n": 3
+  },
+  {
+   "tag": "劳动力市场",
    "n": 2
   },
   {
-   "tag": "方法论",
+   "tag": "关税",
    "n": 2
   },
   {
@@ -7349,10 +7375,6 @@
   },
   {
    "tag": "全球价值链",
-   "n": 1
-  },
-  {
-   "tag": "劳动力市场",
    "n": 1
   },
   {
@@ -7609,7 +7631,7 @@
    "homepage": "https://economics.yale.edu/people/costas-arkolakis",
    "openalex": "A5074612370",
    "s2": "71841281",
-   "items": 1
+   "items": 2
   },
   {
    "name": "Treb Allen",
@@ -8581,6 +8603,19 @@
   }
  ],
  "events": [
+  {
+   "conf_id": "n1449045",
+   "title": "International Trade and Investment Program Meeting, Spring 2028",
+   "type_name": "Program Meeting",
+   "start_date": "2028-04-07",
+   "end_date": "",
+   "display_date": "April 7-8, 2028",
+   "location": "Cambridge, MA",
+   "organizers": "Stephen J. Redding",
+   "url": "https://www.nber.org/conferences/international-trade-and-investment-program-meeting-spring-2028",
+   "agenda": "empty",
+   "papers": []
+  },
   {
    "conf_id": "n1440753",
    "title": "International Trade and Investment Program Meeting, Fall 2027",
