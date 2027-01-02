@@ -1,7 +1,30 @@
 {
- "generated_at": "2027-01-01 09:49",
+ "generated_at": "2027-01-02 09:33",
  "window_days": 365,
  "items": [
+  {
+   "uid": "oa:W4226545874",
+   "source": "top5",
+   "title": "Eclipse of Rent Sharing: The Effects of Managers’ Business Education on Wages and the Labor Share in the United States and Denmark",
+   "authors": "Daron Acemoğlu, Alex Xi He, Daniel le Maire",
+   "venue": "American Economic Review",
+   "url": "https://doi.org/10.1257/aer.20231640",
+   "date": "2026-12-30",
+   "abstract": "We provide evidence that CEOs with a business degree reduce wages and the labor share in the United States and Denmark. Firms appointing business managers are not on differential trends and do not enjoy higher output, investment, or employment growth thereafter. An IV strategy based on the composition of the board of directors at the time of new appointments indicates that these are causal effects. Exploiting exogenous export shocks, we establish that a key mechanism for these wage effects is changes in rent-sharing practices and provide evidence suggesting that these effects are driven by business managers prioritizing shareholder value. (JEL D22, D33, E25, G31, G32, G34, J31)",
+   "summary_zh": "研究发现，拥有商科学位的CEO会降低美丹两国工资与劳动份额，外生出口冲击下的租金分享变化是机制。",
+   "title_zh": "租金分享的日食：管理者商业教育对美国与丹麦工资和劳动份额的影响",
+   "abstract_zh": "我们提供证据表明，拥有商科学位的CEO会降低美国和丹麦的工资及劳动份额。任命商业管理者的企业在之后并未呈现差异化趋势，也没有获得更高的产出、投资或就业增长。一项基于新任命时董事会构成的工具变量策略表明，这些是因果效应。利用外生出口冲击，我们确定这些工资效应的一个关键机制是租金分享实践的变化，并提供证据表明这些效应可能由商业管理者优先考虑股东价值所驱动。（JEL D22, D33, E25, G31, G32, G34, J31）",
+   "tags": [
+    "劳动力市场",
+    "企业异质性",
+    "其他"
+   ],
+   "extra": {
+    "journal_short": "AER",
+    "keyword_hit": "export",
+    "doi": "10.1257/aer.20231640"
+   }
+  },
   {
    "uid": "oa:W7255043265",
    "source": "scholar",
@@ -3712,10 +3735,7 @@
    "extra": {
     "scholar_name": "Esteban Rossi-Hansberg",
     "work_type": "report",
-    "doi": "10.3386/w35811",
-    "versions": [
-     "scholar"
-    ]
+    "doi": "10.3386/w35811"
    }
   },
   {
@@ -3740,8 +3760,7 @@
     "work_type": "report",
     "doi": "10.3386/w35785",
     "versions": [
-     "nber",
-     "scholar"
+     "nber"
     ]
    }
   },
@@ -3941,10 +3960,7 @@
    "extra": {
     "scholar_name": "Chad Bown",
     "work_type": "article",
-    "doi": "10.1111/aepr.70048",
-    "versions": [
-     "scholar"
-    ]
+    "doi": "10.1111/aepr.70048"
    }
   },
   {
@@ -4160,10 +4176,7 @@
    "extra": {
     "scholar_name": "Brent Neiman",
     "work_type": "article",
-    "doi": "10.1257/jep.20251486",
-    "versions": [
-     "scholar"
-    ]
+    "doi": "10.1257/jep.20251486"
    }
   },
   {
@@ -4596,8 +4609,7 @@
     "work_type": "report",
     "doi": "10.3386/w35453",
     "versions": [
-     "nber",
-     "scholar"
+     "nber"
     ]
    }
   },
@@ -6241,10 +6253,7 @@
    "extra": {
     "scholar_name": "Pol Antras",
     "work_type": "report",
-    "doi": "10.3386/w34983",
-    "versions": [
-     "scholar"
-    ]
+    "doi": "10.3386/w34983"
    }
   },
   {
@@ -6673,681 +6682,20 @@
     "work_type": "report",
     "doi": "10.59576/lse.20260107a"
    }
-  },
-  {
-   "uid": "s2:287799657",
-   "source": "scholar",
-   "title": "US-China Cooperative Interdependence: Opportunities and Obstacles",
-   "authors": "Marcus Noland, C. Bown, Mary E. Lovely, Warwick J. McKibbin",
-   "venue": "Social Science Research Network",
-   "url": "https://doi.org/10.2139/ssrn.6637279",
-   "date": "2026-01-01",
-   "abstract": "Growing distrust and strategic rivalry between the US and China have shifted their relationship from mutually beneficial cooperation to costly conflict. The papers in this PIIE Briefing explore ways the two countries can pursue a structured, negotiated approach to economic disengagement while still collaborating on shared goals to address climate change, public health, and demographic challenges. Failure to find ways to cooperate—even while competing—will continue to hurt both economies and the rest of the world and also slow progress on tackling urgent global problems.",
-   "summary_zh": "探讨中美从合作转向冲突后如何以结构化谈判实现经济脱钩并保持气候等合作，指出不合作将损害两国与全球。",
-   "title_zh": "中美合作性相互依存：机遇与障碍",
-   "abstract_zh": "美中之间日益加剧的不信任和战略竞争已使两国关系从互利合作转向代价高昂的冲突。本 PIIE Briefing 中的文章探讨了两国如何采取结构化、经谈判的经济脱钩方式，同时仍在应对气候变化、公共卫生和人口挑战等共同目标上开展合作。未能找到合作方式——即使在竞争的同时——将继续损害两国经济和世界其他地区，并拖慢应对紧迫全球问题的进展。",
-   "tags": [
-    "贸易政策",
-    "其他"
-   ],
-   "extra": {
-    "scholar_name": "Chad Bown",
-    "versions": [
-     "scholar"
-    ]
-   }
-  },
-  {
-   "uid": "s2:284970157",
-   "source": "scholar",
-   "title": "Trade and Domestic Distortions: The Case of Informality",
-   "authors": "Rafael Dix-Carneiro, P. Goldberg, C. Meghir, Gabriel Ulyssea",
-   "venue": "Econometrica",
-   "url": "https://doi.org/10.3982/ecta19378",
-   "date": "2026-01-01",
-   "abstract": "We examine the effects of international trade in the presence of a set of domestic distortions giving rise to informality, a prevalent phenomenon in developing countries. In our quantitative model, the informal sector arises from burdensome taxes and regulations that are imperfectly enforced by the government. In equilibrium, smaller, less productive firms face fewer distortions than larger, more productive ones, potentially leading to substantial misallocation. We show that in settings with a large informal sector, the gains from trade are significantly amplified, as reductions in trade barriers imply a reallocation of resources from initially less distorted to more distorted firms. We confirm findings from earlier reduced‐form studies that the informal sector mitigates the impact of negative labor demand shocks on unemployment. Nonetheless, the informal sector can exacerbate the adverse real income effects of economic downturns, amplifying misallocation. Last, our research sheds light on the relationship between trade openness and cross‐firm wage inequality.",
-   "summary_zh": "构建定量模型研究非正规部门下的贸易收益，发现贸易收益被放大，非正规部门也放大衰退的负面收入效应。",
-   "title_zh": "贸易与国内扭曲：非正规性案例",
-   "abstract_zh": "我们考察在一组引发非正规性的国内扭曲存在时国际贸易的影响；非正规性是发展中国家一种普遍现象。在我们的量化模型中，非正规部门源于政府执行不完善的繁重税收和管制。在均衡中，规模较小、生产率较低的企业面临的扭曲少于规模较大、生产率较高的企业，这可能造成严重的资源错配。我们表明，在存在庞大非正规部门的背景下，贸易收益被显著放大，因为贸易壁垒的降低意味着资源从最初扭曲较少的企业重新配置到扭曲较多的企业。我们证实了早期简约式研究的发现，即非正规部门缓解负向劳动需求冲击对失业的影响。尽管如此，非正规部门可能加剧经济衰退对实际收入的不利效应，放大资源错配。最后，我们的研究有助于揭示贸易开放与企业间工资不平等之间的关系。",
-   "tags": [
-    "企业异质性",
-    "劳动力市场"
-   ],
-   "extra": {
-    "scholar_name": "Pinelopi Goldberg",
-    "versions": [
-     "top5"
-    ]
-   }
-  },
-  {
-   "uid": "oa:W7220936952",
-   "source": "scholar",
-   "title": "The Unequal Trade War",
-   "authors": "Jinyuan Qiu, Shu Shen, Liugang Sheng, Hongyan Zhao",
-   "venue": "SSRN Electronic Journal",
-   "url": "https://doi.org/10.2139/ssrn.7576938",
-   "date": "2026-01-01",
-   "abstract": "",
-   "summary_zh": "无摘要，标题显示研究贸易战的不平等影响，具体方法与发现未知。",
-   "title_zh": "不平等的贸易战",
-   "abstract_zh": "",
-   "tags": [
-    "贸易战",
-    "关税",
-    "贸易政策"
-   ],
-   "extra": {
-    "scholar_name": "盛柳刚",
-    "work_type": "preprint",
-    "doi": "10.2139/ssrn.7576938"
-   }
-  },
-  {
-   "uid": "oa:W7220675622",
-   "source": "scholar",
-   "title": "The changing nature of international trade and its implications for development",
-   "authors": "Pinelopi Koujianou Goldberg, Michèle Ruta",
-   "venue": "Handbook of development economics",
-   "url": "https://doi.org/10.1016/bs.hesde.2026.09.004",
-   "date": "2026-01-01",
-   "abstract": "",
-   "summary_zh": "综述国际贸易性质变化及其对发展中国家发展影响。",
-   "title_zh": "国际贸易性质的变化及其对发展的影响",
-   "abstract_zh": "",
-   "tags": [
-    "全球价值链",
-    "贸易政策",
-    "其他"
-   ],
-   "extra": {
-    "scholar_name": "Pinelopi Goldberg",
-    "work_type": "book-chapter",
-    "doi": "10.1016/bs.hesde.2026.09.004"
-   }
-  },
-  {
-   "uid": "oa:W7213750576",
-   "source": "scholar",
-   "title": "Trade Liberalization, Intermediate Input, and the Labor Share",
-   "authors": "Jing Hang, Cui Hu, Chaoqun Zhan, Mohan Zhou",
-   "venue": "SSRN Electronic Journal",
-   "url": "https://doi.org/10.2139/ssrn.7493568",
-   "date": "2026-01-01",
-   "abstract": "",
-   "summary_zh": "无摘要，无法确定方法与核心发现；主题为贸易自由化、中间投入与劳动收入份额。",
-   "title_zh": "贸易自由化、中间投入与劳动份额",
-   "abstract_zh": "",
-   "tags": [
-    "贸易政策",
-    "劳动力市场"
-   ],
-   "extra": {
-    "scholar_name": "詹超群",
-    "work_type": "preprint",
-    "doi": "10.2139/ssrn.7493568"
-   }
-  },
-  {
-   "uid": "oa:W7213090140",
-   "source": "top5",
-   "title": "The Role of Trade in Premature Deindustrialization and Industry Polarization",
-   "authors": "Michael J. Sposi, Kei‐Mu Yi, Jing Zhang",
-   "venue": "Econometrica",
-   "url": "https://doi.org/10.3982/ecta20428",
-   "date": "2026-01-01",
-   "abstract": "We document two key patterns of structural change: premature deindustrialization and rising industry polarization. Using a dynamic open‐economy model with sector‐biased technological change (SBTC), we evaluate the role of trade in these shifts. Trade alone does not cause premature deindustrialization, but its interaction with SBTC—transmitting global technological change, amplifying the decline in manufacturing's relative price over time, and generating manufacturing trade imbalances across countries—deepens premature deindustrialization over time. Industry polarization, by contrast, emerges only through trade‐driven specialization, as countries diverge along lines of comparative advantage.",
-   "summary_zh": "用动态开放经济模型评估贸易作用，发现贸易单独不致过早去工业化，但与偏向性技术进步交互加深之，产业极化源于贸易专业化。",
-   "title_zh": "贸易在过早去工业化与产业极化中的作用",
-   "abstract_zh": "我们记录了结构转型的两个关键模式：过早去工业化和产业极化加剧。我们使用一个包含部门偏向型技术变革（SBTC）的动态开放经济模型，评估贸易在这些变化中的作用。贸易本身不会导致过早去工业化，但它与SBTC的相互作用——传导全球技术变革、随时间推移放大制造业相对价格的下降，并造成各国间制造业贸易失衡——会随时间推移加深过早去工业化。相比之下，产业极化仅通过贸易驱动的专业化出现，因为各国沿着比较优势的方向分化。",
-   "tags": [
-    "其他"
-   ],
-   "extra": {
-    "journal_short": "ECMA",
-    "keyword_hit": "comparative advantage",
-    "doi": "10.3982/ecta20428"
-   }
-  },
-  {
-   "uid": "oa:W7208619553",
-   "source": "scholar",
-   "title": "How to win a trade war was wir jetzt über den globalen Handel der Zukunft wissen müssen",
-   "authors": "Soumaya Keynes, Chad P. Bown, Bernhard 1872-1947 Schmid, Ariston",
-   "venue": "article",
-   "url": "https://openalex.org/W7208619553",
-   "date": "2026-01-01",
-   "abstract": "",
-   "summary_zh": "文章讨论贸易战制胜之道及未来全球贸易政策走向，属政策分析。",
-   "title_zh": "如何赢得贸易战：我们现在需要了解的未来全球贸易",
-   "abstract_zh": "",
-   "tags": [
-    "贸易战",
-    "贸易政策"
-   ],
-   "extra": {
-    "scholar_name": "Chad Bown",
-    "work_type": "article",
-    "doi": ""
-   }
-  },
-  {
-   "uid": "oa:W7204488702",
-   "source": "scholar",
-   "title": "The Unintended Decarbonization Effect of Exchange Rate Appreciation: Firm-Level Evidence from China",
-   "authors": "Mi Dai, Jiashu Hu, Bing Lu",
-   "venue": "SSRN Electronic Journal",
-   "url": "https://doi.org/10.2139/ssrn.7360664",
-   "date": "2026-01-01",
-   "abstract": "",
-   "summary_zh": "基于中国企业层面数据，研究汇率升值的非预期脱碳效应，发现升值有助于减排。",
-   "title_zh": "汇率升值的意外脱碳效应：来自中国企业的证据",
-   "abstract_zh": "",
-   "tags": [
-    "汇率",
-    "企业异质性",
-    "其他"
-   ],
-   "extra": {
-    "scholar_name": "戴觅",
-    "work_type": "preprint",
-    "doi": "10.2139/ssrn.7360664"
-   }
-  },
-  {
-   "uid": "oa:W7203667300",
-   "source": "scholar",
-   "title": "Not wearing Prada: Do private sanctions reinforce official sanctions?",
-   "authors": "Beata Smarzynska Javorcik, Maxim Chupilkin, Alexander Plekhanov, Aleksandra Peeva",
-   "venue": "SSRN Electronic Journal",
-   "url": "https://doi.org/10.2139/ssrn.7304021",
-   "date": "2026-01-01",
-   "abstract": "",
-   "summary_zh": "研究私人制裁是否强化官方制裁；因无摘要，方法与发现未明。",
-   "title_zh": "不穿Prada：私人制裁会强化官方制裁吗？",
-   "abstract_zh": "",
-   "tags": [
-    "制裁",
-    "贸易政策"
-   ],
-   "extra": {
-    "scholar_name": "Beata Javorcik",
-    "work_type": "preprint",
-    "doi": "10.2139/ssrn.7304021"
-   }
-  },
-  {
-   "uid": "oa:W7202275359",
-   "source": "scholar",
-   "title": "Made with China: Global Supply Chains and the Limits of US Decoupling",
-   "authors": "Mary E. Lovely, Yuting (Christine) Wan",
-   "venue": "SSRN Electronic Journal",
-   "url": "https://doi.org/10.2139/ssrn.7273238",
-   "date": "2026-01-01",
-   "abstract": "",
-   "summary_zh": "考察中国嵌入的全球供应链与美国对华脱钩限度；无摘要，方法及发现未明。",
-   "title_zh": "中国制造：全球供应链与美国脱钩的限度",
-   "abstract_zh": "",
-   "tags": [
-    "全球价值链",
-    "供应链",
-    "贸易政策"
-   ],
-   "extra": {
-    "scholar_name": "Mary Lovely",
-    "work_type": "preprint",
-    "doi": "10.2139/ssrn.7273238"
-   }
-  },
-  {
-   "uid": "oa:W7161999152",
-   "source": "scholar",
-   "title": "Climate change, climate policy, and trade",
-   "authors": "Farid Farrokhi, Samuel S. Kortum, Ishan Nath",
-   "venue": "Elsevier eBooks",
-   "url": "https://doi.org/10.1016/bs.hesecc.2026.02.001",
-   "date": "2026-01-01",
-   "abstract": "",
-   "summary_zh": "探讨气候变化与气候政策对贸易的影响；无摘要，具体方法与核心发现不详",
-   "title_zh": "气候变化、气候政策与贸易",
-   "abstract_zh": "",
-   "tags": [
-    "贸易政策",
-    "其他"
-   ],
-   "extra": {
-    "scholar_name": "Samuel Kortum",
-    "work_type": "book-chapter",
-    "doi": "10.1016/bs.hesecc.2026.02.001"
-   }
-  },
-  {
-   "uid": "oa:W7160846905",
-   "source": "scholar",
-   "title": "Adapting Under Decoupling: U.S. Sanctions, Supply Chain Localization and the Rise of Domestic Suppliers in China",
-   "authors": "Heiwai Tang Z, Shuzhong Ma, Yifan Chen, Hongsheng Zhang",
-   "venue": "SSRN Electronic Journal",
-   "url": "https://doi.org/10.2139/ssrn.6750217",
-   "date": "2026-01-01",
-   "abstract": "",
-   "summary_zh": "考察美国制裁与脱钩背景下中国供应链本地化及本土供应商崛起，方法与发现需阅正文。",
-   "title_zh": "脱钩下的适应：美国制裁、供应链本地化与中国国内供应商的崛起",
-   "abstract_zh": "",
-   "tags": [
-    "制裁",
-    "供应链",
-    "产业政策"
-   ],
-   "extra": {
-    "scholar_name": "邓希炜",
-    "work_type": "preprint",
-    "doi": "10.2139/ssrn.6750217"
-   }
-  },
-  {
-   "uid": "oa:W7160196930",
-   "source": "scholar",
-   "title": "The Transformation of Empirical International Trade in the 21st Century: The Rise of Data",
-   "authors": "Andrew B. Bernard",
-   "venue": "The International Economy",
-   "url": "https://doi.org/10.5652/internationaleconomy/ie2026.29.03.ab",
-   "date": "2026-01-01",
-   "abstract": "",
-   "summary_zh": "综述21世纪实证国际贸易研究的转型，指出数据兴起推动问题、方法与证据的革新。",
-   "title_zh": "21世纪实证国际贸易的转型：数据的兴起",
-   "abstract_zh": "",
-   "tags": [
-    "方法论",
-    "其他"
-   ],
-   "extra": {
-    "scholar_name": "Andrew Bernard",
-    "work_type": "article",
-    "doi": "10.5652/internationaleconomy/ie2026.29.03.ab"
-   }
-  },
-  {
-   "uid": "oa:W7160132669",
-   "source": "scholar",
-   "title": "A World Trading System For Whom? Evidence from Global Tariffs",
-   "authors": "Rodrigo Adão, John Sturm, Arnaud Costinot, Dave Donaldson",
-   "venue": "CESifo",
-   "url": "https://doi.org/10.65864/u1y2bu7wdi",
-   "date": "2026-01-01",
-   "abstract": "We use global tariffs to reveal the weights that nations implicitly place on the welfare of their trading partners relative to their own. Our estimated welfare weights suggest that formal and informal rules of the world trading system make countries internalize the impact of their policies onto others to a substantial extent, though not fully. On average, countries place 25% less value on transfers to foreigners than transfers to their own residents. Across nations, we find that countries that put higher welfare weights on the welfare of foreigners also tend to receive higher weights from them, consistent with a general form of reciprocity among nations. Using our estimated welfare weights, we provide a first look at what countries stand to lose, or gain, fromthe dissolution of the world trading system as we know it.",
-   "summary_zh": "利用全球关税估计各国对贸易伙伴福利的隐含权重，发现平均低估外国人转移支付25%，且存在互惠性。",
-   "title_zh": "世界贸易体系为谁服务？来自全球关税的证据",
-   "abstract_zh": "我们利用全球关税来揭示各国相对于本国福利而隐含赋予其贸易伙伴福利的权重。我们估计的福利权重表明，世界贸易体系的正式和非正式规则使各国在很大程度上将其政策对其他国家的影响内部化，尽管并非完全如此。平均而言，各国对向外国人的转移所赋予的价值比对向其本国居民的转移低25%。跨国来看，我们发现，对外国人福利赋予更高福利权重的国家，也往往从它们那里获得更高的权重，这与国家间一般形式的互惠相一致。利用我们估计的福利权重，我们初步考察了各国将从我们所熟知的世界贸易体系解体中获得什么损失或收益。",
-   "tags": [
-    "关税",
-    "贸易政策"
-   ],
-   "extra": {
-    "scholar_name": "Arnaud Costinot",
-    "work_type": "report",
-    "doi": "10.65864/u1y2bu7wdi",
-    "versions": [
-     "scholar"
-    ]
-   }
-  },
-  {
-   "uid": "oa:W7154926248",
-   "source": "scholar",
-   "title": "Verlagerung von CO2-Emissionen durch EU-Klimapolitik? Ein Überblick",
-   "authors": "Harald Fadinger, Andreas Gerster, Philip U. Sauré, Joschka Wanner",
-   "venue": "Econstor (Econstor)",
-   "url": "https://openalex.org/W7154926248",
-   "date": "2026-01-01",
-   "abstract": "Emissionsverlagerung (Leakage) ist real, aber begrenzt: Studien zeigen, dass etwa 10-30 % der durch EU-Klimapolitik eingesparten Emissionen ins Ausland verlagert werden. Der Großteil der Emissionsreduktionen bleibt jedoch global wirksam, sodass die Politik insgesamt effektiv ist. • Kaum Evidenz für ein \"Grünes Paradoxon\": Die Befürchtung, dass Klimapolitik zu einem vorgezogenen Anstieg von Emissionen führt, wird empirisch nicht bestätigt. Stattdessen reagieren Unternehmen oft mit geringeren Investitionen in fossile Energien, was Emissionen eher senkt. • EU setzt Instrumente gegen Wettbewerbsnachteile ein: Dazu gehören kostenlose Emissionszertifikate sowie der CO₂-Grenzausgleich (CBAM), der Importe entsprechend ihrer Emissionen bepreist. Ziel ist es, Leakage zu reduzieren und gleiche Wettbewerbsbedingungen zu schaffen. • Wirksamkeit der Instrumente hängt stark vom Design ab: Der aktuelle CBAM erfasst nur wenige Sektoren und hat daher begrenzte Wirkung auf globale Emissionen. Eine Ausweitung auf mehr Sektoren könnte die Emissionsreduktion deutlich erhöhen. • Klimapolitik bringt zusätzliche Vorteile: Neben Emissionsreduktionen fördert sie Innovationen, verbessert die Luftqualität und stärkt Energie- sowie geopolitische Unabhängigkeit. Diese positiven Nebeneffekte erhöhen den Gesamtnutzen der Maßnahmen.",
-   "summary_zh": "综述欧盟气候政策碳泄漏与CBAM效果，发现泄漏有限但CBAM覆盖不足。",
-   "title_zh": "欧盟气候政策导致二氧化碳排放转移？一个综述",
-   "abstract_zh": "排放转移（Leakage）是真实存在的，但程度有限：研究表明，由欧盟气候政策节约的排放中约10-30%被转移到国外。然而，大部分减排在全球范围内仍然有效，因此该政策总体上是有效的。• 几乎没有证据支持“绿色悖论”：对气候政策会导致排放提前上升的担忧未得到实证证实。相反，企业往往以减少对化石能源的投资作出反应，这更倾向于降低排放。• 欧盟采用工具应对竞争劣势：其中包括免费排放配额以及二氧化碳边境调节机制（CBAM），该机制根据进口产品的排放对其定价。目标是减少泄漏并创造公平的竞争条件。• 工具的有效性在很大程度上取决于设计：当前CBAM仅涵盖少数部门，因此对全球排放的影响有限。将其扩大到更多部门可能显著提高减排量。• 气候政策带来额外优势：除减排外，它还促进创新、改善空气质量，并增强能源以及地缘政治独立性。这些积极副作用提高了措施的总收益。",
-   "tags": [
-    "贸易政策",
-    "关税"
-   ],
-   "extra": {
-    "scholar_name": "Harald Fadinger",
-    "work_type": "report",
-    "doi": ""
-   }
-  },
-  {
-   "uid": "oa:W7134948106",
-   "source": "scholar",
-   "title": "Trade and Multinational Production Model",
-   "authors": "Gabriel Nicolas Michelena, Jingting Fan, Lucio Castro",
-   "venue": "SSRN Electronic Journal",
-   "url": "https://doi.org/10.2139/ssrn.6184340",
-   "date": "2026-01-01",
-   "abstract": "",
-   "summary_zh": "构建贸易与跨国生产模型，考察贸易成本与企业跨国生产决策；无摘要，核心发现未明。",
-   "title_zh": "贸易与跨国生产模型",
-   "abstract_zh": "",
-   "tags": [
-    "企业异质性",
-    "方法论"
-   ],
-   "extra": {
-    "scholar_name": "樊静婷",
-    "work_type": "preprint",
-    "doi": "10.2139/ssrn.6184340"
-   }
-  },
-  {
-   "uid": "oa:W7130402550",
-   "source": "scholar",
-   "title": "Reserves, Sanctions and Tariffs in a Time of Uncertainty",
-   "authors": "Menzie Chinn, Jeffrey A. Frankel, Hiro Ito",
-   "venue": "SSRN Electronic Journal",
-   "url": "https://doi.org/10.2139/ssrn.6259416",
-   "date": "2026-01-01",
-   "abstract": "",
-   "summary_zh": "无摘要，无法确认方法与发现；标题显示研究不确定性下外汇储备、制裁与关税的关联。",
-   "title_zh": "不确定性时期的储备、制裁与关税",
-   "abstract_zh": "",
-   "tags": [
-    "制裁",
-    "关税",
-    "汇率"
-   ],
-   "extra": {
-    "scholar_name": "Jeffrey Frankel",
-    "work_type": "preprint",
-    "doi": "10.2139/ssrn.6259416"
-   }
-  },
-  {
-   "uid": "oa:W7128663471",
-   "source": "scholar",
-   "title": "Navigating industrial policy",
-   "authors": "Beata Smarzynska Javorcik, Alexander Plekhanov",
-   "venue": "Econstor (Econstor)",
-   "url": "https://openalex.org/W7128663471",
-   "date": "2026-01-01",
-   "abstract": "Industrial policies can be effective where markets fail, including in supporting green transition. Industrial policies often pursue multiple conflicting objectives that must be prioritized. To counteract discrimination against foreign interests, industrial policies should include competitive elements and market tests. Industrial policies should include sunset clauses and evaluation mechanisms to help assess whether the policy should be extended. Evaluation units could be made of independent experts, particularly in cases where the administrative capacity of governments is limited.",
-   "summary_zh": "文章讨论产业政策的设计原则，主张在市场失灵处使用，并加入竞争、日落条款与评估机制。",
-   "title_zh": "驾驭产业政策",
-   "abstract_zh": "产业政策在市场失灵之处可以是有效的，包括在支持绿色转型方面。产业政策往往追求多个相互冲突的目标，必须对这些目标进行优先排序。为了抵消对外国利益的歧视，产业政策应包含竞争性要素和市场检验。产业政策应包含日落条款和评估机制，以帮助评估该政策是否应被延长。评估单位可由独立专家组成，特别是在政府行政能力有限的情况下。",
-   "tags": [
-    "产业政策",
-    "贸易政策"
-   ],
-   "extra": {
-    "scholar_name": "Beata Javorcik",
-    "work_type": "article",
-    "doi": ""
-   }
-  },
-  {
-   "uid": "oa:W7128654513",
-   "source": "scholar",
-   "title": "The new era of industrial policy: Evidence and implications",
-   "authors": "Adam Jakubik, Michèle Ruta, Samuel Pienknagura",
-   "venue": "Econstor (Econstor)",
-   "url": "https://openalex.org/W7128654513",
-   "date": "2026-01-01",
-   "abstract": "Industrial policy interventions have surged since 2020, increasingly driven by geopolitical concerns. The New Industrial Policy Observatory reveals over 36,000 interventions globally since 2009, enabling a systematic analysis of patterns and impacts. Industrial policies can improve products' competitiveness in some cases, but the impact is short-lived and there is no evidence of self-sustaining virtuous cycles. Effective industrial policy requires careful design, strong governance, and multilateral cooperation to manage spillover effects.",
-   "summary_zh": "利用全球3.6万余项干预数据，分析产业政策模式与效果，发现竞争力提升短暂，需多边合作管理溢出。",
-   "title_zh": "产业政策的新时代：证据与启示",
-   "abstract_zh": "自2020年以来，产业政策干预激增，且日益受到地缘政治关切的驱动。新产业政策观察站显示，自2009年以来全球已有超过36,000项干预，从而使对模式与影响的系统分析成为可能。产业政策在某些情况下可以提高产品的竞争力，但其影响是短暂的，且没有证据表明存在自我维持的良性循环。有效的产业政策需要审慎设计、强有力的治理和多边合作，以管理溢出效应。",
-   "tags": [
-    "产业政策",
-    "贸易政策"
-   ],
-   "extra": {
-    "scholar_name": "Michele Ruta",
-    "work_type": "article",
-    "doi": ""
-   }
-  },
-  {
-   "uid": "oa:W7127179160",
-   "source": "top5",
-   "title": "Coordination and Commitment in International Climate Action: Evidence From Palm Oil",
-   "authors": "Allan J. Hsiao",
-   "venue": "Econometrica",
-   "url": "https://doi.org/10.3982/ecta20608",
-   "date": "2026-01-01",
-   "abstract": "Weak environmental regulation has global consequences. When domestic regulation fails, the international community can target emitters with trade policy. I develop a dynamic empirical framework for evaluating trade policy as a substitute for domestic regulation, and I apply the framework to the market for palm oil, a major driver of deforestation and global CO 2 emissions. Relative to business as usual, a domestic production tax of 50% reduces CO 2 emissions by 7.4 Gt from 1988 to 2016, amounting to 0.26 Gt annually. Coordinated, committed import tariffs of similar magnitude reduce emissions by 5.4 Gt over the same period. The cost of these import tariffs is only $15 per ton of CO 2 , even accounting for compensating transfers that recognize welfare losses for producing countries. Without coordination and commitment, import tariffs have more limited effects. Alternative policies include domestic export taxes, which are fiscally appealing independent of emission concerns, and a carbon border adjustment mechanism, which encourages domestic regulation.",
-   "summary_zh": "构建动态实证框架评估贸易政策替代国内环境监管，发现协调承诺的棕榈油进口关税可低成本减排。",
-   "title_zh": "国际气候行动中的协调与承诺：来自棕榈油的证据",
-   "abstract_zh": "薄弱的环境监管会产生全球性后果。当国内监管失灵时，国际社会可以通过贸易政策针对排放者。我构建了一个动态实证框架，用于评估贸易政策作为国内监管替代手段的作用，并将该框架应用于棕榈油市场，棕榈油是森林砍伐和全球CO2排放的主要驱动因素。相对于一切照常，50%的国内生产税在1988年至2016年间使CO2排放减少7.4 Gt，相当于每年减少0.26 Gt。协调且承诺实施的类似幅度进口关税在同一时期使排放减少5.4 Gt。这些进口关税的成本仅为每吨CO2 15美元，即便计入承认生产国福利损失的补偿性转移支付也是如此。若无协调与承诺，进口关税的效果更为有限。替代政策包括国内出口税，这类税即使与排放关切无关也具有财政吸引力；以及碳边境调节机制，该机制鼓励国内监管。",
-   "tags": [
-    "关税",
-    "贸易政策"
-   ],
-   "extra": {
-    "journal_short": "ECMA",
-    "keyword_hit": "trade policy",
-    "doi": "10.3982/ecta20608"
-   }
-  },
-  {
-   "uid": "oa:W7127175808",
-   "source": "top5",
-   "title": "A Framework for Geoeconomics",
-   "authors": "Christopher Clayton, Matteo Maggiori, Jesse Schreger",
-   "venue": "Econometrica",
-   "url": "https://doi.org/10.3982/ecta23206",
-   "date": "2026-01-01",
-   "abstract": "Governments use their countries' economic strength from financial and trade relationships to achieve geopolitical and economic goals. We provide a model of the sources of geoeconomic power and how it is wielded. The source of this power is the ability of a hegemonic country to coordinate threats across disparate economic relationships as a means of enforcement on foreign entities. The hegemon wields this power to demand costly actions out of the targeted entities, including mark‐ups, import restrictions, tariffs, and political concessions. The hegemon uses its power to change targeted entities' activities to manipulate the global equilibrium in its favor and increase its power. A sector is strategic either in helping the hegemon form threats or in manipulating the world equilibrium via input‐output amplification. The hegemon acts a global enforcer, thus adding value to the world economy, but destroys value by distorting the equilibrium in its favor.",
-   "summary_zh": "构建地缘经济权力模型，分析霸权国如何协调跨金融与贸易威胁，以关税和进口限制迫使目标让步并扭曲全球均衡。",
-   "title_zh": "地缘经济学框架",
-   "abstract_zh": "政府利用其国家在金融和贸易关系中的经济实力来实现地缘政治和经济目标。我们提供了一个关于地缘经济权力来源及其如何被运用的模型。这种权力的来源是一个霸权国家协调跨越不同经济关系的威胁的能力，以此作为对外国实体实施强制的手段。霸权国运用这种权力要求目标实体采取代价高昂的行动，包括加价、进口限制、关税和政治让步。霸权国运用其权力改变目标实体的活动，以操纵全球均衡使之有利于自己，并增强自身权力。一个部门之所以具有战略性，要么是因为它有助于霸权国形成威胁，要么是因为它通过投入产出放大来操纵世界均衡。霸权国充当全球执法者，从而为世界经济增加价值，但通过扭曲均衡使之有利于自己而破坏价值。",
-   "tags": [
-    "贸易政策",
-    "制裁",
-    "关税"
-   ],
-   "extra": {
-    "journal_short": "ECMA",
-    "keyword_hit": "tariff",
-    "doi": "10.3982/ecta23206"
-   }
-  },
-  {
-   "uid": "oa:W7125904979",
-   "source": "scholar",
-   "title": "To Find Relative Earnings Gains After the China Shock, Look Upstream and Outside Manufacturing",
-   "authors": "Justin R. Pierce, Peter K. Schott, Cristina J. Tello-Trillo",
-   "venue": "International Finance Discussion Paper",
-   "url": "https://doi.org/10.17016/ifdp.2026.1431",
-   "date": "2026-01-01",
-   "abstract": "We find that US workers outside manufacturing exhibit relative earnings increases after US trade liberalization with China. These relative gains cumulate over time as the beneficial effect of a worker’s upstream exposure—increased competition from China in input markets—more than offsets the detrimental impact of her own and downstream (customer) exposures. These relative gains are smaller for non-manufacturing workers with less ex ante firm tenure and lower initial earnings, and are absent among manufacturing workers due to a lack of upstream gains and stronger downstream losses.",
-   "summary_zh": "利用工人上游暴露分析中国贸易自由化对收入影响，发现制造业外工人相对收入上升，上游收益抵消自身与下游损失。",
-   "title_zh": "寻找中国冲击后的相对收入增长：关注上游与制造业之外",
-   "abstract_zh": "我们发现，美国对华贸易自由化之后，制造业以外的美国工人表现出相对收入增加。这些相对收益随时间累积，因为工人上游暴露——投入品市场中来自中国的竞争加剧——的有利效应抵消其自身及下游（客户）暴露的不利影响而有余。对于事前企业任期较短且初始收入较低的非制造业工人，这些相对收益较小；而在制造业工人中，由于缺乏上游收益且下游损失更强，这些相对收益并不存在。",
-   "tags": [
-    "贸易政策",
-    "劳动力市场",
-    "全球价值链"
-   ],
-   "extra": {
-    "scholar_name": "Peter Schott",
-    "work_type": "article",
-    "doi": "10.17016/ifdp.2026.1431"
-   }
-  },
-  {
-   "uid": "oa:W7125610536",
-   "source": "scholar",
-   "title": "Long-term impacts of trade liberalization: Treaty ports and firm export in China",
-   "authors": "Larry Dongxiao Qiu, Xing Wei, Heiwai Tang Z",
-   "venue": "SSRN Electronic Journal",
-   "url": "https://doi.org/10.2139/ssrn.6127966",
-   "date": "2026-01-01",
-   "abstract": "",
-   "summary_zh": "无摘要；论文主题为中国通商口岸贸易自由化对企业出口的长期影响，方法与核心发现未供。",
-   "title_zh": "贸易自由化的长期影响：通商口岸与中国企业出口",
-   "abstract_zh": "",
-   "tags": [
-    "贸易政策",
-    "贸易史",
-    "企业异质性"
-   ],
-   "extra": {
-    "scholar_name": "邓希炜",
-    "work_type": "preprint",
-    "doi": "10.2139/ssrn.6127966"
-   }
-  },
-  {
-   "uid": "oa:W7124970828",
-   "source": "scholar",
-   "title": "How Restrictive is U.S. Trade Policy?",
-   "authors": "Michael Waugh",
-   "venue": "National Bureau of Economic Research",
-   "url": "https://doi.org/10.3386/w34687",
-   "date": "2026-01-01",
-   "abstract": "This short note computes Trade Restrictiveness Index measures for current U.S. trade policy.Building on the ideas of Anderson and Neary (1996, 2005), the Trade Restrictiveness Index is the uniform tariff that leaves the U.S. consumer as well off as under actual policy.As of October 2025, U.S. trade policy is twice as restrictive as headline tariff numbers suggest.The Trade Restrictiveness Index is 23 percent, which stands in contrast to the 11 percent average tariff rate.Trade policy towards Canada and Mexico is two to three times more restrictive than average tariff rates suggest.Sectoral analysis shows that the restrictiveness is concentrated in vehicles, machinery, and electrical equipment.",
-   "summary_zh": "基于Anderson-Neary构建贸易限制指数，发现2025年10月美国贸易政策限制性为23%，约为平均关税11%的两倍。",
-   "title_zh": "美国贸易政策限制性有多高？",
-   "abstract_zh": "本简短说明计算了当前美国贸易政策的贸易限制指数指标。基于Anderson和Neary（1996，2005）的思想，贸易限制指数是使美国消费者与实际政策下同样福利水平的统一关税。截至2025年10月，美国贸易政策的限制性是指标题关税数字所显示的两倍。贸易限制指数为23%，这与11%的平均关税税率形成对比。对加拿大和墨西哥的贸易政策比平均关税税率所显示的限制性高出两到三倍。部门分析显示，限制性集中在车辆、机械和电气设备。",
-   "tags": [
-    "贸易政策",
-    "关税"
-   ],
-   "extra": {
-    "scholar_name": "Michael Waugh",
-    "work_type": "report",
-    "doi": "10.3386/w34687",
-    "versions": [
-     "scholar"
-    ]
-   }
-  },
-  {
-   "uid": "oa:W7123337072",
-   "source": "scholar",
-   "title": "World Trading System For Whom? Evidence from Global Tariffs",
-   "authors": "Rodrigo Adão, John Sturm, Arnaud Costinot, Dave Donaldson",
-   "venue": "National Bureau of Economic Research",
-   "url": "https://doi.org/10.3386/w34658",
-   "date": "2026-01-01",
-   "abstract": "We use global tariffs to reveal the weights that nations implicitly place on the welfare of their trading partners relative to their own.Our estimated welfare weights suggest that formal and informal rules of the world trading system make countries internalize the impact of their policies onto others to a substantial extent, though not fully.On average, countries place 25% less value on transfers to foreigners than transfers to their own residents.Across nations, we find that countries that put higher welfare weights on the welfare of foreigners also tend to receive higher weights from them, consistent with a general form of reciprocity among nations.Using our estimated welfare weights, we provide a first look at what countries stand to lose, or gain, from the dissolution of the world trading system as we know it.",
-   "summary_zh": "利用全球关税估计各国对他国福利的隐含权重，发现平均对国外转移估值低25%且存在互惠，并评估体系瓦解得失。",
-   "title_zh": "世界贸易体系为谁？基于全球关税的证据",
-   "abstract_zh": "我们使用全球关税来揭示各国隐含赋予其贸易伙伴福利相对于自身福利的权重。我们估计的福利权重表明，世界贸易体系的正式与非正式规则使各国在很大程度上、尽管并非完全地将其政策对他国的影响内部化。平均而言，各国对向外国人的转移支付所赋予的价值比对向其本国居民的转移支付所赋予的价值低25%。在各个国家之间，我们发现，对外国人福利赋予更高福利权重的国家，也往往从外国人那里获得更高的权重，这与国家间一种一般形式的互惠相一致。使用我们估计的福利权重，我们初步考察了随着我们所知的世界贸易体系解体，各国可能损失或获得什么。",
-   "tags": [
-    "关税",
-    "贸易政策",
-    "贸易协定"
-   ],
-   "extra": {
-    "scholar_name": "Arnaud Costinot",
-    "work_type": "report",
-    "doi": "10.3386/w34658",
-    "versions": [
-     "scholar"
-    ]
-   }
-  },
-  {
-   "uid": "oa:W7119027989",
-   "source": "scholar",
-   "title": "Employment Impacts of the CHIPS Act",
-   "authors": "Bilge Erten, Joseph Eugène Stiglitz, Eric Verhoogen",
-   "venue": "National Bureau of Economic Research",
-   "url": "https://doi.org/10.3386/w34625",
-   "date": "2026-01-01",
-   "abstract": "The CHIPS and Science Act, enacted in August 2022, is a key element of the revival of U.S. industrial policy.We examine the short-term employment effects of the act.Drawing on quarterly industry-by-county data from the Quarterly Census of Employment and Wages (QCEW), we implement two county-level difference-in-difference designs, the first comparing counties with pre-existing semiconductor facilities to other counties with high-tech industries and the second comparing counties with semiconductor fabrication facilities (which were targeted for the bulk of the CHIPS funding) to counties with non-fabrication semiconductor facilities.Using both approaches, we find robust, positive employment impacts in affected counties.The effects began at the time of the passage in the Senate of a precursor bill, in anticipation of the signing of the CHIPS Act.Our preferred estimates suggest an increase of 110 jobs per affected county in the first design and 180 jobs per affected county in the second design.We also find robust positive impacts on local construction employment.Evidence on total employment and GDP at the county level, as well as on employment in upstream input sectors, is mixed.Simple back-of-the-envelope calculations (which come with caveats) suggest national direct employment effects of approximately 15,000-16,000 jobs in the core semiconductor sector and indirect effects of 28,000-35,000 jobs in related sectors.",
-   "summary_zh": "基于县级双重差分，评估CHIPS法案对半导体设施所在县就业的短期影响，发现就业显著增加。",
-   "title_zh": "《芯片法案》的就业影响",
-   "abstract_zh": "2022年8月颁布的《芯片与科学法案》是美国复兴的关键要素。产业政策。我们考察该法案的短期就业效应。利用《就业与工资季度普查》（QCEW）的季度行业—县数据，我们实施了两项县级双重差分设计：第一项将先前设有半导体设施的县与其他拥有高科技产业的县进行比较，第二项将拥有半导体制造设施（这些设施是《芯片法案》大部分资金的目标对象）的县与拥有非制造类半导体设施的县进行比较。使用这两种方法，我们发现受影响县的就业受到稳健且正向的影响。这些效应始于参议院通过一项前身法案之时，即预期《芯片法案》签署之际。我们偏好的估计表明，在第一项设计中每个受影响县增加110个就业岗位，在第二项设计中每个受影响县增加180个就业岗位。我们还发现对当地建筑就业具有稳健的正向影响。关于县级总就业和GDP、以及上游投入部门就业的证据则好坏参半。简单的粗略估算（附带保留意见）表明全国直接就业大约15,000-16,000个核心半导体部门就业岗位的ent效应，以及相关部门28,000-35,000个就业岗位的间接效应。",
-   "tags": [
-    "产业政策",
-    "劳动力市场",
-    "供应链"
-   ],
-   "extra": {
-    "scholar_name": "Eric Verhoogen",
-    "work_type": "report",
-    "doi": "10.3386/w34625",
-    "versions": [
-     "scholar"
-    ]
-   }
-  },
-  {
-   "uid": "oa:W7118880642",
-   "source": "scholar",
-   "title": "Carbon Border Adjustment Mechanism and Trade Policy: A Quantitative Analysis",
-   "authors": "Haichao Fan, Yuan Mei, Tong Ni, Huanhuan Wang",
-   "venue": "SSRN Electronic Journal",
-   "url": "https://doi.org/10.2139/ssrn.6003654",
-   "date": "2026-01-01",
-   "abstract": "",
-   "summary_zh": "无摘要；标题显示其定量分析碳边境调节机制与贸易政策的互动及影响。",
-   "title_zh": "碳边境调节机制与贸易政策：一项定量分析",
-   "abstract_zh": "",
-   "tags": [
-    "贸易政策",
-    "关税"
-   ],
-   "extra": {
-    "scholar_name": "樊海潮",
-    "work_type": "preprint",
-    "doi": "10.2139/ssrn.6003654"
-   }
-  },
-  {
-   "uid": "oa:W7118393108",
-   "source": "scholar",
-   "title": "Quality Upgrading in Global Supply Chains: Evidence from Colombian Coffee",
-   "authors": "Rocco Macchiavello, Josepa Miquel‐Florensa, Nicolas de Roux, Eric Verhoogen, Mario Bernasconi, Patrick Farrell",
-   "venue": "National Bureau of Economic Research",
-   "url": "https://doi.org/10.3386/w34610",
-   "date": "2026-01-01",
-   "abstract": "Do the returns to quality upgrading pass through supply chains to primary producers?We explore this question in the context of Colombia's coffee sector, in which market outcomes depend on interactions between farmers, exporters (which operate mills), and international buyers, and contracts are for the most part not legally enforceable.We formalize the hypothesis that quality upgrading is subject to a key hold-up problem: producing high-quality beans requires long-term investments by farmers, but there is no guarantee that an exporter will pay a quality premium when the beans arrive at its mills.An international buyer with sufficient demand for high-quality coffee can solve this problem by imposing a vertical restraint on the exporter, requiring the exporter to pay a quality premium to farmers.Combining internal records from two exporters, comprehensive administrative data, and the staggered rollout of a buyer-driven quality-upgrading program, we find empirical support for the key theoretical predictions, both the lack of pass-through of quality premia under normal circumstances and the possibility of a buyer-driven solution through a vertical restraint.Calibration of the model suggests that one-third to two-thirds of the (substantial) gains from the program accrue to farmers, with the vertical restraint playing a critical role.The results are consistent with the hypotheses that quality upgrading can provide a path to higher incomes for farmers, but also that it is unlikely to be viable under standard market conditions in the sector.",
-   "summary_zh": "研究质量升级收益能否经全球供应链惠及农户，结合哥伦比亚咖啡出口商记录与买家驱动项目发现，纵向约束可使部分收益传导至农户。",
-   "title_zh": "全球供应链中的质量升级：来自哥伦比亚咖啡的证据",
-   "abstract_zh": "质量升级的收益会通过供应链传递给初级生产者吗？我们在哥伦比亚咖啡产业的背景下探讨这一问题。在该产业中，市场结果取决于农民、出口商（其经营加工厂）与国际买家之间的互动，而且合同在很大程度上不具有法律上的可执行性。我们形式化如下假说：质量升级受制于一个关键的套牢问题：生产高质量咖啡豆需要农民进行长期投资，但无法保证当咖啡豆运抵出口商的加工厂时，出口商会支付质量溢价。对高质量咖啡有足够需求的国际买家可以通过对出口商施加纵向约束来解决这一问题，要求出口商向农民支付质量溢价。结合两家出口商的内部记录、全面的行政数据，以及一项由买家驱动的质量升级项目的交错推出，我们为主要理论预测找到了实证支持：既包括正常情形下质量溢价缺乏传递，也包括通过纵向约束实现买家驱动解决方案的可能性。模型校准表明表明，该项目（可观的）收益的三分之一至三分之二归于农民，而纵向约束发挥了关键作用。这些结果与以下假设相一致：质量升级能够为农民提供一条通向更高收入的路径，但在该部门的标准市场条件下，这种升级不太可能可行。",
-   "tags": [
-    "全球价值链",
-    "供应链"
-   ],
-   "extra": {
-    "scholar_name": "Eric Verhoogen",
-    "work_type": "report",
-    "doi": "10.3386/w34610",
-    "versions": [
-     "scholar"
-    ]
-   }
-  },
-  {
-   "uid": "oa:W3189134921",
-   "source": "scholar",
-   "title": "Relationship Stickiness, International Trade, and Economic Uncertainty",
-   "authors": "Martin, Julien, Isabelle Méjean, Mathieu Parenti",
-   "venue": "HAL (Le Centre pour la Communication Scientifique Directe)",
-   "url": "https://doi.org/10.1162/rest_a_01396",
-   "date": "2026-01-01",
-   "abstract": "International audience",
-   "summary_zh": "研究关系粘性如何影响国际贸易，并考察经济不确定性在其中的作用与调整机制。",
-   "title_zh": "关系粘性、国际贸易与经济不确定性",
-   "abstract_zh": "国际读者",
-   "tags": [
-    "贸易弹性",
-    "其他"
-   ],
-   "extra": {
-    "scholar_name": "Isabelle Mejean",
-    "work_type": "article",
-    "doi": "10.1162/rest_a_01396"
-   }
   }
  ],
  "themes": [
   {
    "tag": "贸易政策",
-   "n": 8
+   "n": 7
   },
   {
    "tag": "企业异质性",
-   "n": 4
+   "n": 5
+  },
+  {
+   "tag": "劳动力市场",
+   "n": 3
   },
   {
    "tag": "方法论",
@@ -7362,12 +6710,12 @@
    "n": 3
   },
   {
-   "tag": "劳动力市场",
+   "tag": "关税",
    "n": 2
   },
   {
-   "tag": "关税",
-   "n": 2
+   "tag": "其他",
+   "n": 1
   },
   {
    "tag": "贸易弹性",
@@ -7383,10 +6731,6 @@
   },
   {
    "tag": "汇率",
-   "n": 1
-  },
-  {
-   "tag": "贸易战",
    "n": 1
   }
  ],
@@ -7466,7 +6810,7 @@
    "homepage": "https://economics.yale.edu/people/pinelopi-goldberg",
    "openalex": "A5036094586",
    "s2": "46223052",
-   "items": 5
+   "items": 3
   },
   {
    "name": "Nina Pavcnik",
@@ -7488,7 +6832,7 @@
    "homepage": "",
    "openalex": "A5041390477",
    "s2": "2412051900",
-   "items": 1
+   "items": 0
   },
   {
    "name": "Amit Khandelwal",
@@ -7587,7 +6931,7 @@
    "homepage": "https://economics.mit.edu/people/faculty/arnaud-costinot",
    "openalex": "A5013535154",
    "s2": "66125727",
-   "items": 5
+   "items": 3
   },
   {
    "name": "Dave Donaldson",
@@ -7620,7 +6964,7 @@
    "homepage": "https://economics.yale.edu/people/samuel-kortum",
    "openalex": "A5089629708",
    "s2": "39855208",
-   "items": 1
+   "items": 0
   },
   {
    "name": "Costas Arkolakis",
@@ -7708,7 +7052,7 @@
    "homepage": "",
    "openalex": "A5013651639",
    "s2": "46221253",
-   "items": 70
+   "items": 68
   },
   {
    "name": "Douglas Irwin",
@@ -7741,7 +7085,7 @@
    "homepage": "",
    "openalex": "A5034238250",
    "s2": "2247847567",
-   "items": 3
+   "items": 2
   },
   {
    "name": "Esteban Rossi-Hansberg",
@@ -8082,7 +7426,7 @@
    "homepage": "https://www.waugheconomics.com/",
    "openalex": "A5083502022",
    "s2": "2256551789",
-   "items": 3
+   "items": 2
   },
   {
    "name": "Jan De Loecker",
@@ -8104,7 +7448,7 @@
    "homepage": "https://econ.columbia.edu/economists/eric-verhoogen/",
    "openalex": "A5034286129",
    "s2": "74076813",
-   "items": 2
+   "items": 0
   },
   {
    "name": "Robert Staiger",
@@ -8247,7 +7591,7 @@
    "homepage": "https://blogs.worldbank.org/en/team/m/michele-ruta",
    "openalex": "A5054884314",
    "s2": "113918412",
-   "items": 8
+   "items": 7
   },
   {
    "name": "Mary Lovely",
@@ -8258,7 +7602,7 @@
    "homepage": "https://www.economicstrategygroup.org/publication-author/mary-lovely/",
    "openalex": "A5086314249",
    "s2": "21581629",
-   "items": 1
+   "items": 0
   },
   {
    "name": "Joseph Shapiro",
@@ -8324,7 +7668,7 @@
    "homepage": "https://www.hwtang.com/index.html",
    "openalex": "A5002997803",
    "s2": "49687731",
-   "items": 2
+   "items": 0
   },
   {
    "name": "戴觅",
@@ -8335,7 +7679,7 @@
    "homepage": "https://www.nber.org/people/mi_dai",
    "openalex": "A5033311687",
    "s2": "72983258",
-   "items": 1
+   "items": 0
   },
   {
    "name": "樊海潮",
@@ -8346,7 +7690,7 @@
    "homepage": "https://ride.fudan.edu.cn/en/info/1006/1042.htm",
    "openalex": "A5063738306",
    "s2": "145250989",
-   "items": 4
+   "items": 3
   },
   {
    "name": "李志远",
@@ -8390,7 +7734,7 @@
    "homepage": "https://chaoqunzhan.weebly.com/",
    "openalex": "A5083740727",
    "s2": "121680824",
-   "items": 3
+   "items": 2
   },
   {
    "name": "张鹏龙",
@@ -8412,7 +7756,7 @@
    "homepage": "https://english.ckgsb.edu.cn/faculty/fan-jingting/",
    "openalex": "A5011226878",
    "s2": "144120557",
-   "items": 2
+   "items": 1
   },
   {
    "name": "梅源",
@@ -8478,7 +7822,7 @@
    "homepage": "https://research.cuhk.edu.hk/en/persons/liugang-sheng/",
    "openalex": "A5033830687",
    "s2": "47356607",
-   "items": 2
+   "items": 1
   },
   {
    "name": "崔晓敏",
@@ -8511,7 +7855,7 @@
    "homepage": "https://www.sciencespo.fr/department-economics/directory/mejean-isabelle/",
    "openalex": "A5083167458",
    "s2": "70608201",
-   "items": 3
+   "items": 2
   },
   {
    "name": "Lionel Fontagne",
@@ -8533,7 +7877,7 @@
    "homepage": "https://ucrisportal.univie.ac.at/en/persons/harald-fadinger/",
    "openalex": "A5062513709",
    "s2": "113699500",
-   "items": 4
+   "items": 3
   },
   {
    "name": "Beata Javorcik",
@@ -8544,7 +7888,7 @@
    "homepage": "https://economics.web.ox.ac.uk/people/beata-javorcik",
    "openalex": "A5076368323",
    "s2": "66785330",
-   "items": 8
+   "items": 6
   },
   {
    "name": "Holger Breinlich",
@@ -8588,7 +7932,7 @@
    "homepage": "https://scholar.harvard.edu/frankel",
    "openalex": "A5112084481",
    "s2": "3852924",
-   "items": 1
+   "items": 0
   },
   {
    "name": "Maurice Obstfeld",
